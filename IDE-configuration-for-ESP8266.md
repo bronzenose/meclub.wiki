@@ -5,3 +5,7 @@
 3. In the IDE, find the menus Tools -> Upload Speed...; select the fastest ("921600");
 3. In the IDE, find the menus Tools -> CPU Frequency...; select the fastest ("160MHz");
 3. In the IDE, find the menus Sketch -> Libraries and install WebSockets library by Markus Sattler (use Sketch -> Include Library -> Library Manager...) and type WebSockets into the search bar; scroll to find the one by Markus Sattler;
+
+
+1. Install the Arduino IDE
+![A screenshot of a blank new project in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/Arduino%20IDE%20-%20blank%20new%20project.png)
