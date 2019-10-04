@@ -9,7 +9,7 @@ There are several steps to doing this.  This page has an outline and then, below
 1. Install the Arduino IDE by following the [instructions for MacOSX at Arduino.cc](https://www.arduino.cc/en/Guide/MacOSX).
 1. In the Arduino IDE, add new hardware options.
 2. In the Arduino IDE, install ESP8266 boards by going to the menus Tools -> Board -> Boards Manager... and install "esp8266 by ESP8266 Community".
-3. In the IDE, find the menus Tools -> Board...; select "Node MCU1.0" as your board;
+3. In the IDE, find the menus Tools -> Board...; select "Node MCU1.0 (ESP-12E Module)" as your board;
 4. In the IDE, find the menus Tools -> Flash Size...; select then set flash size to "4M (1M SPIFFS)";
 5. In the IDE, find the menus Tools -> Upload Speed...; select the fastest ("921600");
 6. In the IDE, find the menus Tools -> CPU Frequency...; select the fastest ("160MHz");
@@ -46,7 +46,18 @@ Choose `Boards Manager` to get the Boards Manager Dialog.  In the top right, the
 
 ![A screenshot of the Boards Manager dialog in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-BoardsManagerDialog.png)
 
+## Select and Configure NodeMCU 1.0
 
+In the IDE, find the menus Tools -> Board...; select "Node MCU1.0 (ESP-12E Module)" as your board;
 
+In the IDE, find the menus Tools -> Flash Size...; select then set flash size to "4M (1M SPIFFS)";
+
+In the IDE, find the menus Tools -> Upload Speed...; select the fastest ("921600");
+
+In the IDE, find the menus Tools -> CPU Frequency...; select the fastest ("160MHz");
+
+Your Tools menu should look something like this:
+
+![A screenshot of the configured Tools menu in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-ToolsMenuConfigured.png)
 
 
