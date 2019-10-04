@@ -73,3 +73,6 @@ There are a bajillion libraries!  Type `websockets esp` into the <i>Filter your 
 
 ![A screenshot of the Library Manager menu in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-LibraryManagerDialogFiltered.png)
 
+# DONE!
+
+Phew, that was a lot of stuff.  Well done!
