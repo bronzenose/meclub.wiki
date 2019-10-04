@@ -61,3 +61,15 @@ Your Tools menu should look something like this:
 ![A screenshot of the configured Tools menu in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-ToolsMenuConfigured.png)
 
 
+## Install WebSockets Library
+Find the menu Sketch -> Include Library -> Library Manager...
+
+![A screenshot of the Library Manager menu in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-LibraryManagerMenu.png)
+
+Open the manager, you should have a dialog like this:
+![A screenshot of the Library Manager menu in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-LibraryManagerDialog.png)
+
+There are a bajillion libraries!  Type `websockets esp` into the <i>Filter your search...</i> search box.  Find the one by Markus Sattler and install it.  The screenshot doesn't show the `Install` button for me because I have already installed it.
+
+![A screenshot of the Library Manager menu in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-LibraryManagerDialogFiltered.png)
+
