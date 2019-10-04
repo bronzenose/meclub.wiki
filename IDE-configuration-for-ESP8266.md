@@ -1,11 +1,30 @@
-1. In the Arduino IDE Follow [instructions for configuring the Arduino IDE for new hardware](https://github.com/esp8266/Arduino#installing-with-boards-manager).  The instructions will tell you how to add the URL "https://arduino.esp8266.com/stable/package_esp8266com_index.json" to your arduino IDE's board manager.
+Before we program our microcontrollers we have to install some software (called Arduino IDE) that lets us type in programs and send them to the microcontroller.
+
+After we install the Arduino IDE we have to tell it about what kind of microcontroller we are using.
+
+There are several steps to doing this.  This page has an outline and then, below, it has details of just what to do.
+
+# Outline
+
+1. Install the Arduino IDE by following the [instructions for MacOSX at Arduino.cc](https://www.arduino.cc/en/Guide/MacOSX).
+1. In the Arduino IDE, add new hardware options.
 2. In the Arduino IDE, install ESP8266 boards by going to the menus Tools -> Board -> Boards Manager... and install "esp8266 by ESP8266 Community".
 3. In the IDE, find the menus Tools -> Board...; select "Node MCU1.0" as your board;
-3. In the IDE, find the menus Tools -> Flash Size...; select then set flash size to "4M (1M SPIFFS)";
-3. In the IDE, find the menus Tools -> Upload Speed...; select the fastest ("921600");
-3. In the IDE, find the menus Tools -> CPU Frequency...; select the fastest ("160MHz");
-3. In the IDE, find the menus Sketch -> Libraries and install WebSockets library by Markus Sattler (use Sketch -> Include Library -> Library Manager...) and type WebSockets into the search bar; scroll to find the one by Markus Sattler;
+4. In the IDE, find the menus Tools -> Flash Size...; select then set flash size to "4M (1M SPIFFS)";
+5. In the IDE, find the menus Tools -> Upload Speed...; select the fastest ("921600");
+6. In the IDE, find the menus Tools -> CPU Frequency...; select the fastest ("160MHz");
+7. In the IDE, find the menus Sketch -> Libraries and install WebSockets library by Markus Sattler (use Sketch -> Include Library -> Library Manager...) and type WebSockets into the search bar; scroll to find the one by Markus Sattler;
 
+# Details
 
-1. Install the Arduino IDE
-![A screenshot of a blank new project in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/Arduino%20IDE%20-%20blank%20new%20project.png)
+## Install the Arduino IDE
+After you install you should have a new app icon somewhere on your desktop.  It looks like this:
+![Arduino IDE app icon](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-AppIcon.png)
+Run the IDE app.  You should see something like this:
+![A screenshot of a blank new project in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-BlankNewProject.png)
+
+## Add New Hardware Options
+In the Arduino IDE, find the Preferences menu (the easiest way might be to press ⌘ and the comma key, <kbd>⌘,</kbd>)  
+
+find the Preferences menu (the easiest way might be to press ⌘ and the comma key, <kbd>⌘,</kbd>)  Follow [instructions for configuring the Arduino IDE for new hardware](https://github.com/esp8266/Arduino#installing-with-boards-manager).  The instructions will tell you how to add the URL "https://arduino.esp8266.com/stable/package_esp8266com_index.json" to your arduino IDE's board manager.
+
