@@ -1,7 +1,7 @@
 # Configuración del entorno de desarrollo integrado para ESP8266
 # ESP8266集成開發環境配置
 
-Before we program our microcontroller (`microcontrolador, palataforma 微控制器`) we have to install some software (`software 軟件`) that lets us type in programs (`programas de computador 電腦程序`), compile them and send them to our hardware (`hardware 硬件`).  This sort of software is called an Integrated Development Environment or IDE for short (`entorno de desarrollo integrado, 集成开发环境`).
+Before we program our microcontroller (`microcontrolador 微控制器`) we have to install some software (`software 軟件`) that lets us type in programs (`programas de computador 電腦程序`), compile them and send them to our hardware (`hardware 硬件`).  This sort of software is called an Integrated Development Environment or IDE for short (`entorno de desarrollo integrado, 集成开发环境`).
 
 After we install the Arduino IDE we have to tell it about what kind of microcontroller we are using.
 
