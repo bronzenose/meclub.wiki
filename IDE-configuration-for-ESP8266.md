@@ -7,8 +7,11 @@ After we install the Arduino IDE we have to tell it about what kind of microcont
 
 There are several steps to doing this.  This web page (`página web 網頁`) has an outline and then, below, it has details of just what to do.
 
-# Outline
+***
 
+# Outline
+# Esbozo
+# 摘要
 1. Install the Arduino IDE by following the [instructions for MacOSX at Arduino.cc](https://www.arduino.cc/en/Guide/MacOSX).
 1. In the Arduino IDE, add new hardware options.
 2. In the Arduino IDE, install ESP8266 boards by going to the menus Tools -> Board -> Boards Manager... and install "esp8266 by ESP8266 Community".
@@ -18,7 +21,13 @@ There are several steps to doing this.  This web page (`página web 網頁`) has
 6. In the IDE, find the menus Tools -> CPU Frequency...; select the fastest ("160MHz");
 7. In the IDE, find the menus Sketch -> Libraries and install WebSockets library by Markus Sattler (use Sketch -> Include Library -> Library Manager...) and type WebSockets into the search bar; scroll to find the one by Markus Sattler;
 
+***
+
 # Details
+# detalles
+# 細節
+
+***
 
 ## Install the Arduino IDE
 ## Instale el IDE de Arduino
