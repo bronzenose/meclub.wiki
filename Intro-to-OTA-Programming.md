@@ -19,7 +19,45 @@ Your laptop can't connect to two WiFi networks at once so you need to switch bac
 
 If you can't get a web page from the internet or you can't get to your microcontroller, double check which WiFi network you're on: OneRing for internet, <YourName> for your microcontroller.
 
-# Download a Sample Program
-# Descargar un programa de muestra
-# 下載示例程序
-Join the wifi with your name.  You'll need to enter your password.  Once you're connected, visit this page: `http://192.168.4.1`  You can copy and paste the URL or follow this link: [http://192.168.4.1](http://192.168.4.1).
+Because these instructions are on the internet but your microcontroller is not, make sure you keep open a web page tab with these instructions and use a different tab to open your microcontroller web page otherwise you might have to keep changing WiFi back and forth.
+
+Also, while you're on the internet and before you join your microcontroller's WiFi network, make sure you have the password ready by finding the email instructions I sent to you.
+
+## Sign In To Your Wifi Network
+## Inicie sesión en su red wifi
+## 登錄到您的Wifi網絡
+
+Join the wifi with your name.  You'll need to enter your password.  Once you're connected, visit this page: `http://192.168.4.1`  You can copy and paste the URL or follow this link: [http://192.168.4.1](http://192.168.4.1).  You should see a simple page that says:
+
+>> **Hello <yourname>**
+>> **Hello microelectronics club!**
+>> Copy your code from HelloClub.ino
+
+If you see that page, well done!  You've connected to your microcontroller.
+
+# Copy And Paste a Sample Program
+# Copiar y pegar un programa de muestra
+# 複製並粘貼示例程序
+
+## Copy
+## copiar
+## 複製
+There's a link on that "Hello" page to a file called _HelloClub.ino_.  Follow that link and you should see a page full of code.
+
+![Sample code in user agent](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/Browser-HelloClub-SampleCode.png)
+
+Select all the code and copy it to your clipboard.  A quick way to select and copy all the content of the web page might be to click anywhere in the web page and then press ⌘ and the A key to select all, then ⌘ and the C key to copy: <kbd>⌘A</kbd> <kbd>⌘C</kbd>.
+
+![Sample code selected in user agent](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/Browser-HelloClub-SampleCode-Selected.png)
+
+## Paste
+## pegar
+## 糊
+
+Run the Arduino IDE:
+
+![Arduino IDE app icon](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-AppIcon.png)
+
+Select all the code that's there and delete it;
+
+Then paste the code you copied from _HelloClub.ino_.
