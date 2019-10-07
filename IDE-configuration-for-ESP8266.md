@@ -1,4 +1,4 @@
-Before we program our microcontrollers we have to install some software (called Arduino IDE) that lets us type in programs and send them to the microcontroller.
+Before we program our microcontrollers we have to install some software that lets us type in programs, compile them and send them to the microcontroller.  This sort of software is called an Integrated Development Environment or IDE for short (entorno de desarrollo integrado, 集成开发环境).
 
 After we install the Arduino IDE we have to tell it about what kind of microcontroller we are using.
 
