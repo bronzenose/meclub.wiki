@@ -49,7 +49,7 @@ In the Arduino IDE, find the Preferences menu (`menú 選單` the easiest way mi
 
 ![A screenshot of the settings dialog in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-SettingsDialog.png)
 
-Near the bottom (near where my cursor is in the screenshot) there's a place to enter `Additional Boards Manager URLs`.  Yours should be blank.  Copy and paste (`Copiar y pegar 複製和粘貼`) the following into the empty box and hit <kbd>enter</kbd> or click the OK button.
+Near the bottom (near where my cursor is in the screenshot) there's a place to enter `Additional Boards Manager URLs`.  Yours should be blank.  Copy and paste (`Copiar y pegar 複製和粘貼`) the following into the empty box and hit <kbd>enter</kbd> (`presione la tecla Intro del teclado 按鍵盤輸入鍵`) or click the OK button.
 
 > `https://arduino.esp8266.com/stable/package_esp8266com_index.json`
 
