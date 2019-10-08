@@ -8,6 +8,8 @@ For this first project we'll do the following:
 * Control the speed of two electric motors based on the web page;
 * Build a steerable vehicle that's remote controlled from the web page.
 
+## Software Updates
+
 Most of the time it's a good idea to keep your computer up to date.  Sometimes it takes a little while though, so if you are asked to download a new version of the IDE or to update libraries or boards, please do so outside the club.  During club time, please say no.
 
 ![Don't update during club time](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-UpdateNo.png)
