@@ -60,7 +60,7 @@ Run the Arduino IDE:
 
 ![Arduino IDE app icon](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-AppIcon.png)
 
-You should see a window appear like this:
+You should have a window like this:
 
 ![A screenshot of a blank new project in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-BlankNewProject.png)
 
@@ -77,9 +77,19 @@ void loop() {
 }
 ```
 
-Select all the code that's there so you can delete it, by pressing <kbd>delete</kbd> or by pasting in your new code.  Either way, paste the code you copied from _HelloClub.ino_.
+Select all the code that's there so you can delete it by pressing <kbd>delete</kbd> or by pasting in your new code.  Either way, paste the code you copied from _HelloClub.ino_.
 
-There's a button with a check in it in the top toolbar; press it. The toolbar looks something like this and the button you need is the leftmost:
+Now that you've entered your program, save it. You'll need to give it a name (a file name).  Call it `HelloClub` (it doesn't actually matter what you call it).  The toolbar looks something like this and the button you need is the rightmost one, the down-arrow:
 
-![Arduino IDE app icon](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-CheckUploadNewOpenSave.png)
+![Arduino IDE toolbar](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-CheckUploadNewOpenSave.png)
+
+## Compile the program
+## Compila el programa
+## 編譯程序
+Now that it's saved, compile the program.  There's a button with a check mark in it in the top toolbar; press it.
+
+It should think for a bit and tell you that it's "Done Compiling" like this:
+
+![Arduino IDE compile success](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-SuccessCompiling.png)
+
 
