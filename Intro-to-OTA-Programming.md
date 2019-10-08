@@ -92,4 +92,4 @@ It should think for a bit and tell you that it's "Done Compiling" like this:
 
 ![Arduino IDE compile success](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-SuccessCompiling.png)
 
-
+If that's not what you see and it says something about `error: redefinition of 'void setup()'` and `error: 'void setup()' previously defined here` (it might say `loop` instead of `setup`) then it's likely that you didn't delete the original code or that you pasted the new code more than once.  Either way, if there's an error then start a new project (the middle button on the toolbar that looks like a new page with dots on it) and follow the instructions again for copying and pasting the sample code.
