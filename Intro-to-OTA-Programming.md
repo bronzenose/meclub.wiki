@@ -79,14 +79,14 @@ void loop() {
 
 Select all the code that's there so you can delete it by pressing <kbd>delete</kbd> or by pasting in your new code.  Either way, paste the code you copied from _HelloClub.ino_.
 
-Now that you've entered your program, save it. You'll need to give it a name (a file name).  Call it `HelloClub` (it doesn't actually matter what you call it).  The toolbar looks something like this and the button you need to save the program is the rightmost one, the down-arrow:
+Now that you've entered your program, save it. You'll need to give it a name (a file name).  Call it `HelloClub` (it doesn't really matter what you call it although there are some rules about what characters you're allowed to use).  The toolbar looks something like this and the button you need to save the program is the rightmost one, the down-arrow ![Arduino IDE toolbar](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-Toolbar-Save.png):
 
 ![Arduino IDE toolbar](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-CheckUploadNewOpenSave.png)
 
 ## Compile the program
 ## Compila el programa
 ## 編譯程序
-Now that it's saved, compile the program.  There's a button with a check mark in it in the top toolbar; press it.
+Now that it's saved, compile the program.  There's a button with a check mark in it in the top toolbar; press it: ![Arduino IDE Verify](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-Toolbar-Verify.png).
 
 It should think for a bit and tell you that it's "Done Compiling" like this:
 
@@ -96,5 +96,34 @@ If that's not what you see and it says something about `error: redefinition of '
 
 An error might look like this:
 
-![Arduino IDE compile success](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-DuplicateSetupAndLoop.png)
+![Arduino IDE compile error](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-DuplicateSetupAndLoop.png)
 
+After you change the program, check whether you made a mistake by compiling it again using the Verify button: ![Arduino IDE Verify Button](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-Toolbar-Verify.png).
+
+At this point you should be able to press Verify ![Arduino IDE Verify](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-Toolbar-Verify.png) and see a successful "Done Compiling" message like this:
+
+![Arduino IDE compile success](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-SuccessCompiling.png)
+
+We'll learn more about the IDE later.  For now, if you have trouble just ask.
+
+# Edit the program
+# Edita el programa
+# 編輯程序
+
+Now that it compiles we know , we'll change it and upload it.  Scroll to the very end of the code in the Arduino IDE.  You should find something like this:
+
+![Arduino IDE bottom of HelloClub.ino](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-HelloClub-ReadyToEdit.png)
+
+Find the line that divides by 1000:
+
+![Arduino IDE code to change in HelloClub.ino](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-HelloClub-ReadyToEdit-masked.png)
+
+This line is dividing by 1000 milliseconds (which is one second) to make the LEDs change one time per second.  Change the `1000` to read `100` so that it changes ten times per second.  Press the Verify button again and make sure you get a happy message rather than the red error messages.
+
+# Upload the program
+# Sube el programa
+# 上傳程序
+
+We must tell the IDE how to find the hardware we want to send the code to.  Arduino IDE calls the path to the hardware a `Port`.  We're using WiFi so our `Port` is the WiFi with your name.  Tell Arduino to use your WiFi by using the `Tools -> Port` menu:
+
+![Arduino IDE Tools Port](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-HelloClub-ReadyToEdit-masked.png)
