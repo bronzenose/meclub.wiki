@@ -100,7 +100,11 @@ An error might look like this:
 
 After you change the program, check whether you made a mistake by compiling it again using the Verify button: ![Arduino IDE Verify Button](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-Toolbar-Verify.png).
 
-At this point you should be able to press Verify ![Arduino IDE Verify](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-Toolbar-Verify.png) and see a successful "Done Compiling" message like this:
+## Before you move on
+## Antes de seguir adelante
+## 在繼續之前
+
+Before you move on, make sure you can press Verify and see a successful "Done Compiling" message like this:
 
 ![Arduino IDE compile success](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-SuccessCompiling.png)
 
@@ -126,7 +130,17 @@ This line is dividing by 1000 milliseconds (which is one second) to make the LED
 
 We must tell the IDE how to find the hardware we want to send the code to.  Arduino IDE calls the path to the hardware a `Port`.  We're using WiFi so our `Port` is the WiFi with your name.  Tell Arduino to use your WiFi by using the `Tools -> Port` menu:
 
-![Arduino IDE Tools Port](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-HelloClub-Tools-Port.png)
+![Arduino IDE Tools Port](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-Tools-Port.png)
 
-Now that it's connected, upload ![Arduino IDE Tools Port](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-Toolbar-Upload.png)
- your code.
+You'll need your **OTA programming password** for the next step.
+
+Now that the Arduino IDE knows where to send the compiled program, upload ![Arduino IDE Tools Port](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-Toolbar-Upload.png)
+ it.
+
+You should be prompted for your password at least once.  Enter your OTA programming password.
+
+You should see red dots and after it's done (this is easy to miss) it says "uploaded" in the bar between the program and the message window.
+
+After receiving the program, the microcontroller resets itself.  This usually interrupts the WiFi connection with your laptop.  If your microcontroller has no flashing lights, reconnect your laptop to `<yourname>` WiFi.
+
+If everything went right, you should see faster flashing lights.  Well done!  You reprogrammed a microcontroller!  Now it's _really_ yours!
