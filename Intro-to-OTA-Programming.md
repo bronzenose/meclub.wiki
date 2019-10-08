@@ -17,7 +17,7 @@ Your laptop can't connect to two WiFi networks at once so you need to switch bac
 
 ![Screenshot of Apple WiFi menu](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/osx/yos-statusbar-select-wifi.png)
 
-If you can't get a web page from the internet or you can't get to your microcontroller, double check which WiFi network you're on: OneRing for internet, <YourName> for your microcontroller.
+If you can't get a web page from the internet or you can't get to your microcontroller, double check which WiFi network you're on: `OneRing` for internet, `\<YourName\>` for your microcontroller.
 
 Because these instructions are on the internet but your microcontroller is not, make sure you keep open a web page tab with these instructions and use a different tab to open your microcontroller web page otherwise you might have to keep changing WiFi back and forth.
 
@@ -29,9 +29,11 @@ Also, while you're on the internet and before you join your microcontroller's Wi
 
 Join the wifi with your name.  You'll need to enter your password.  Once you're connected, visit this page: `http://192.168.4.1`  You can copy and paste the URL or follow this link: [http://192.168.4.1](http://192.168.4.1).  You should see a simple page that says:
 
->> **Hello <yourname>**
->> **Hello microelectronics club!**
->> Copy your code from HelloClub.ino
+> **Hello \<yourname\>**
+
+> **Hello microelectronics club!**
+
+> Copy your code from HelloClub.ino
 
 If you see that page, well done!  You've connected to your microcontroller.
 
