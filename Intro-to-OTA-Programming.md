@@ -141,6 +141,8 @@ You should be prompted for your password at least once.  Enter your OTA programm
 
 You should see red dots and after it's done (this is easy to miss) it says "uploaded" in the bar between the program and the message window.
 
+![Arduino IDE Tools Port](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-WiFiUpload.png)
+
 After receiving the program, the microcontroller resets itself.  This usually interrupts the WiFi connection with your laptop.  If your microcontroller has no flashing lights, reconnect your laptop to `<yourname>` WiFi.
 
 If everything went right, you should see faster flashing lights.  Well done!  You reprogrammed a microcontroller!  Now it's _really_ yours!
