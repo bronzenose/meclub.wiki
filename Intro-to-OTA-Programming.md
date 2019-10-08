@@ -39,9 +39,9 @@ If you see that page, well done!  You've connected to your microcontroller.
 # Copiar y pegar un programa de muestra
 # 複製並粘貼示例程序
 
-## Copy
-## copiar
-## 複製
+## Step one: Copy
+## Paso uno: copiar
+## 第一步：複製
 There's a link on that "Hello" page to a file called _HelloClub.ino_.  Follow that link and you should see a page full of code.
 
 ![Sample code in user agent](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/Browser-HelloClub-SampleCode.png)
@@ -50,9 +50,9 @@ Select all the code and copy it to your clipboard.  A quick way to select and co
 
 ![Sample code selected in user agent](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/Browser-HelloClub-SampleCode-Selected.png)
 
-## Paste
-## pegar
-## 糊
+## Step two: paste
+## Paso dos: pegar
+## 第二步：糊
 
 Run the Arduino IDE:
 
