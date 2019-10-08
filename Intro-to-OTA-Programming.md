@@ -17,7 +17,7 @@ Your laptop can't connect to two WiFi networks at once so you need to switch bac
 
 ![Screenshot of Apple WiFi menu](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/osx/yos-statusbar-select-wifi.png)
 
-If you can't get a web page from the internet or you can't get to your microcontroller, double check which WiFi network you're on: `OneRing` for internet, `<YourName>` for your microcontroller.
+If you can't get a web page from the internet or you can't get to your microcontroller, double check which WiFi network you're on: `OneRing` (at my house) for internet, `<YourName>` for your microcontroller.
 
 Because these instructions are on the internet and your microcontroller is not, make sure you keep open a web page tab with these instructions and use a different tab to open your microcontroller web page otherwise you might have to keep changing WiFi back and forth.
 
