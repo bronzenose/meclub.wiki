@@ -79,7 +79,7 @@ void loop() {
 
 Select all the code that's there so you can delete it by pressing <kbd>delete</kbd> or by pasting in your new code.  Either way, paste the code you copied from _HelloClub.ino_.
 
-Now that you've entered your program, save it. You'll need to give it a name (a file name).  Call it `HelloClub` (it doesn't actually matter what you call it).  The toolbar looks something like this and the button you need is the rightmost one, the down-arrow:
+Now that you've entered your program, save it. You'll need to give it a name (a file name).  Call it `HelloClub` (it doesn't actually matter what you call it).  The toolbar looks something like this and the button you need to save the program is the rightmost one, the down-arrow:
 
 ![Arduino IDE toolbar](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-CheckUploadNewOpenSave.png)
 
