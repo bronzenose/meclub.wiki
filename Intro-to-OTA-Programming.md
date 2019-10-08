@@ -13,13 +13,13 @@ Usually we think of WiFi as an internet connection.  You were on an internet-con
 ## Changing WiFi Network
 ## cambio de redes WiFi
 ## 改變WiFi網絡
-Your laptop can't connect to two WiFi networks at once so you need to switch back and forth between the two.  You probably already know how but [Apple has instructions](https://support.apple.com/en-us/HT201974).  It looks something like this:
+Your laptop can't connect to two WiFi networks at once so you need to switch back and forth between the two.  You probably already know how and [Apple has instructions](https://support.apple.com/en-us/HT201974).  It looks something like this:
 
 ![Screenshot of Apple WiFi menu](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/osx/yos-statusbar-select-wifi.png)
 
 If you can't get a web page from the internet or you can't get to your microcontroller, double check which WiFi network you're on: `OneRing` for internet, `<YourName>` for your microcontroller.
 
-Because these instructions are on the internet but your microcontroller is not, make sure you keep open a web page tab with these instructions and use a different tab to open your microcontroller web page otherwise you might have to keep changing WiFi back and forth.
+Because these instructions are on the internet and your microcontroller is not, make sure you keep open a web page tab with these instructions and use a different tab to open your microcontroller web page otherwise you might have to keep changing WiFi back and forth.
 
 Also, while you're on the internet and before you join your microcontroller's WiFi network, make sure you have the password ready by finding the email instructions I sent to you.
 
@@ -60,6 +60,21 @@ Run the Arduino IDE:
 
 ![Arduino IDE app icon](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-AppIcon.png)
 
-Select all the code that's there and delete it;
+You should see a window appear like this:
 
-Then paste the code you copied from _HelloClub.ino_.
+![A screenshot of a blank new project in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-BlankNewProject.png)
+
+If you look in the window there's a program in there that says:
+
+```ino
+void setup() {
+// put your setup code here to run once:
+}
+
+void loop() {
+// put your main code here, to run repeatedly:
+
+}
+```
+
+Select all the code that's there so you can delete it, by pressing <kbd>delete</kbd> or by pasting in your new code.  Either way, paste the code you copied from _HelloClub.ino_.
