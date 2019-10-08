@@ -78,3 +78,8 @@ void loop() {
 ```
 
 Select all the code that's there so you can delete it, by pressing <kbd>delete</kbd> or by pasting in your new code.  Either way, paste the code you copied from _HelloClub.ino_.
+
+There's a button with a check in it in the top toolbar; press it. The toolbar looks something like this and the button you need is the leftmost:
+
+![Arduino IDE app icon](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-CheckUploadNewOpenSave.png)
+
