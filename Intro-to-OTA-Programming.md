@@ -1,18 +1,15 @@
 Now that you have installed and configured the IDE (if you haven't, see [[IDE configuration for ESP8266]]) you are ready to claim your microcontroller by programming it to flash a different pattern.
 
 # Passwords in Email
-# contraseñas en correo electrónico
-# 電子郵件中的密碼
+
 These instructions are on a public website so I'll send you an with your passwords.  If you can't find it, I'll happily send it again or read them out to you.  You'll have two passwords: one for the WiFi and one to reprogram your microcontroller.
 
 # Internet and Local Wifi
-# Internet y WiFi local
-# 互聯網和本地WiFi
+
 Usually we think of WiFi as an internet connection.  You were on an internet-connected WiFi when you visited this page and viewed these instructions.  Our microcontrollers can create their own WiFi network that's not connected to the internet.  We will use that _local_ network like a remote control for our microcontrollers; we'll also use it to reprogram them without having to plug them in to our laptops.
 
 ## Changing WiFi Network
-## cambio de redes WiFi
-## 改變WiFi網絡
+
 Your laptop can't connect to two WiFi networks at once so you need to switch back and forth between the two.  You probably already know how and [Apple has instructions](https://support.apple.com/en-us/HT201974).  It looks something like this:
 
 ![Screenshot of Apple WiFi menu](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/osx/yos-statusbar-select-wifi.png)
@@ -24,8 +21,6 @@ Because these instructions are on the internet and your microcontroller is not, 
 Also, while you're on the internet and before you join your microcontroller's WiFi network, make sure you have the password ready by finding the email instructions I sent to you.
 
 ## Sign In To Your Wifi Network
-## Inicie sesión en su red wifi
-## 登錄到您的Wifi網絡
 
 Join the wifi with your name.  You'll need to enter your password.  Once you're connected, visit this page: `http://192.168.4.1`  You can copy and paste the URL or follow this link: [http://192.168.4.1](http://192.168.4.1).  You should see a simple page that says:
 
@@ -38,12 +33,9 @@ Join the wifi with your name.  You'll need to enter your password.  Once you're 
 If you see that page, well done!  You've connected to your microcontroller.
 
 # Copy And Paste a Sample Program
-# Copiar y pegar un programa de muestra
-# 複製並粘貼示例程序
 
 ## Step one: Copy
-## Paso uno: copiar
-## 第一步：複製
+
 There's a link on that "Hello" page to a file called _HelloClub.ino_.  Follow that link and you should see a page full of code.
 
 ![Sample code in user agent](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/Browser-HelloClub-SampleCode.png)
@@ -53,8 +45,6 @@ Select all the code and copy it to your clipboard.  A quick way to select and co
 ![Sample code selected in user agent](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/Browser-HelloClub-SampleCode-Selected.png)
 
 ## Step two: paste
-## Paso dos: pegar
-## 第二步：糊
 
 Run the Arduino IDE:
 
@@ -84,8 +74,7 @@ Now that you've entered your program, save it. You'll need to give it a name (a 
 ![Arduino IDE toolbar](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-CheckUploadNewOpenSave.png)
 
 ## Compile the program
-## Compila el programa
-## 編譯程序
+
 Now that it's saved, compile the program.  There's a button with a check mark in it in the top toolbar; press it: ![Arduino IDE Verify](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-Toolbar-Verify.png).
 
 It should think for a bit and tell you that it's "Done Compiling" like this:
@@ -101,8 +90,6 @@ An error might look like this:
 After you change the program, check whether you made a mistake by compiling it again using the Verify button: ![Arduino IDE Verify Button](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-Toolbar-Verify.png).
 
 ## Before you move on
-## Antes de seguir adelante
-## 在繼續之前
 
 Before you move on, make sure you can press Verify and see a successful "Done Compiling" message like this:
 
@@ -111,8 +98,6 @@ Before you move on, make sure you can press Verify and see a successful "Done Co
 We'll learn more about the IDE later.  For now, if you have trouble just ask.
 
 # Edit the program
-# Edita el programa
-# 編輯程序
 
 Now that it compiles we know , we'll change it and upload it.  Scroll to the very end of the code in the Arduino IDE.  You should find something like this:
 
@@ -125,8 +110,6 @@ Find the line that divides by 1000:
 This line is dividing by 1000 milliseconds (which is one second) to make the LEDs change one time per second.  Change the `1000` to read `100` so that it changes ten times per second.  Press the Verify button again and make sure you get a happy message rather than the red error messages.
 
 # Upload the program
-# Sube el programa
-# 上傳程序
 
 We must tell the IDE how to find the hardware we want to send the code to.  Arduino IDE calls the path to the hardware a `Port`.  We're using WiFi so our `Port` is the WiFi with your name.  Tell Arduino to use your WiFi by using the `Tools -> Port` menu:
 
