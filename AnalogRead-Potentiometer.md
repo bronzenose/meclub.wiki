@@ -2,8 +2,17 @@ Our microcontroller can measure electrical voltages and turn them into a number.
 
 We'll use an electronic device that can produce a variable voltage for us to measure.  The device is called a _potentiometer_ ('pot' for short).  Here is an electrical _schema_ (also known as a _circuit diagram_) for the circuit we're going to build.
 
-![Don't update during club time](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/potentiometer-a0_schem.png)
+![Pot on A0 schema view](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/potentiometer-a0_schem.png)
 
 Here's what it would look like on a _breadboard_.
 
-![Don't update during club time](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/potentiometer-a0_bb.png)
+![Pot on A0 breadboard view](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/potentiometer-a0_bb.png)
+
+We're going to use a _shield_ instead of a _breadboard_.  Our shield is an _ESP12E Motor Shield HW-588_.
+
+![NodeMCU and Shield](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-And-MotorShieldHW-588.jpg).
+
+Insert your NodeMCU into the shield **the right way round**.  Here's a picture of the finished circuit.
+
+![NodeMCU in Shield with pot on A0](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg).
+
