@@ -16,3 +16,9 @@ Insert your NodeMCU into the shield **the right way round**.  Here's a picture o
 
 ![NodeMCU in Shield with pot on A0](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg).
 
+When you are making your circuit, read the labels on the shield, not the ones on the NodeMCU.
+
+![NodeMCU in Shield with pot on A0](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-And-MotorShieldHW-588-Screen.jpg).
+
+Take at least one of the batteries out of your battery holder before you start building the circuit so that you don't accidentally damage the microcontroller.
+
