@@ -22,3 +22,4 @@ When you are making your circuit, read the labels on the shield, not the ones on
 
 Take at least one of the batteries out of your battery holder before you start building the circuit so that you don't accidentally damage the microcontroller.
 
+Make sure you use the pin labeled `3V3` and **not** the one labeled `VIN`.  `3V3` means `3.3 Volts` which is the most we can apply to `A0` without damaging it.  `VIN` will be a bit over 5V which is not nearly enough to hurt a person but it's enough to damage our microcontroller.
