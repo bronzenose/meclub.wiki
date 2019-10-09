@@ -1,17 +1,14 @@
-# Configuración del entorno de desarrollo integrado para ESP8266
-# ESP8266集成開發環境配置
 
-Before we program our microcontroller (`microcontrolador 微控制器`) we have to install some software (`software 軟件`) that lets us type in programs (`programas de computador 電腦程序`), compile them and send them to our hardware (`hardware 硬件`).  This sort of software is called an Integrated Development Environment or IDE for short (`entorno de desarrollo integrado, 集成开发环境`).
+Before we program our microcontroller we have to install some software that lets us type in programs, compile them and send them to our hardware.  This sort of software is called an Integrated Development Environment or IDE for short.
 
 After we install the Arduino IDE we have to tell it about what kind of microcontroller we are using.
 
-There are several steps to doing this.  This web page (`página web 網頁`) has an outline and then, below, it has details of just what to do.
+There are several steps to doing this.  This has an outline and then, below, it has details of just what to do.
 
 ***
 
 # Outline
-# Esbozo
-# 摘要
+
 1. Install the Arduino IDE by following the [instructions for MacOSX at Arduino.cc](https://www.arduino.cc/en/Guide/MacOSX).
 1. In the Arduino IDE, add new hardware options.
 2. In the Arduino IDE, install ESP8266 boards by going to the menus Tools -> Board -> Boards Manager... and install "esp8266 by ESP8266 Community".
@@ -24,15 +21,12 @@ There are several steps to doing this.  This web page (`página web 網頁`) has
 ***
 
 # Details
-# detalles
-# 細節
 
 ***
 
 ## Install the Arduino IDE
-## Instale el IDE de Arduino
-## 安裝Arduino IDE
-After you install you should have a new app icon on your desktop (`icono de la aplicación en tu escritorio 桌面上的應用程序圖標`).  It looks like this:
+
+After you install you should have a new app icon on your desktop.  It looks like this:
 
 ![Arduino IDE app icon](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-AppIcon.png)
 
@@ -41,22 +35,20 @@ Run the Arduino IDE app.  You should see something like this:
 ![A screenshot of a blank new project in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-BlankNewProject.png)
 
 ## Add New Hardware Options
-## Agregar nuevas opciones de hardware
-## 添加新的硬件選項
-Arduino IDE knows about some hardware (also called boards `tablero 板`) but not ours.  We have to tell Arduino where to find information about more boards.
 
-In the Arduino IDE, find the Preferences menu (`menú 選單` the easiest way might be to press ⌘ and the comma key, <kbd>⌘,</kbd>).  It looks like this:
+Arduino IDE knows about some hardware (also called boards) but not ours.  We have to tell Arduino where to find information about more boards.
+
+In the Arduino IDE, find the Preferences menu.  The easiest way might be to press ⌘ and the comma key, <kbd>⌘,</kbd>).  It looks like this:
 
 ![A screenshot of the settings dialog in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-SettingsDialog.png)
 
-Near the bottom (near where my cursor is in the screenshot) there's a place to enter `Additional Boards Manager URLs`.  Yours should be blank.  Copy and paste (`Copiar y pegar 複製和粘貼`) the following into the empty box and hit <kbd>enter</kbd> (`presione la tecla Intro del teclado 按鍵盤輸入鍵`) or click the OK button.
+Near the bottom (near where my cursor is in the screenshot) there's a place to enter `Additional Boards Manager URLs`.  Yours should be blank.  Copy and paste the following into the empty box and hit <kbd>enter</kbd> or click the OK button.
 
 > `https://arduino.esp8266.com/stable/package_esp8266com_index.json`
 
 ## Install New Boards
-## Instalar nuevos tableros
-## 安裝新板
-Now that we told the Arduino IDE where to find more boards we ask it to go and install (`instalar en pc 安裝`) them. Find the menus: Tools -> Board -> Boards Manager... dialog like this:
+
+Now that we told the Arduino IDE where to find more boards we ask it to go and install them. Find the menus: Tools -> Board -> Boards Manager... dialog like this:
 
 ![A screenshot of the Boards Manager menu in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-BoardsManagerMenu.png)
 
@@ -65,8 +57,6 @@ Choose `Boards Manager` to get the Boards Manager Dialog.  In the top right, the
 ![A screenshot of the Boards Manager dialog in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-BoardsManagerDialog.png)
 
 ## Select and Configure NodeMCU 1.0
-## Seleccione y configure NodeMCU 1.0
-## 選擇並配置NodeMCU 1.0
 
 In the IDE, find the menus Tools -> Board...; select "Node MCU1.0 (ESP-12E Module)" as your board;
 
@@ -82,8 +72,7 @@ Your Tools menu should look something like this:
 
 
 ## Install WebSockets Library
-## Instalar la biblioteca de WebSockets
-## 安裝WebSockets庫
+
 Find the menu Sketch -> Include Library -> Library Manager...
 
 ![A screenshot of the Library Manager menu in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-LibraryManagerMenu.png)
@@ -96,7 +85,5 @@ There are a bajillion libraries!  Type `websockets esp` into the <i>Filter your 
 ![A screenshot of the Library Manager menu in Arduino IDE](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-LibraryManagerDialogFiltered.png)
 
 # DONE!
-# ¡HECHO!
-# 完成！
 
 Phew, that was a lot of stuff.  Well done!
