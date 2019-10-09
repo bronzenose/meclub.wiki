@@ -44,6 +44,8 @@ Select all the code and copy it to your clipboard.  A quick way to select and co
 
 ![Sample code selected in user agent](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/Browser-HelloClub-SampleCode-Selected.png)
 
+If for some reason you can't copy the program from the microcontroller's own web page, I saved another copy of it in this _github repo_: [HelloClub.ino](https://raw.githubusercontent.com/bronzenose/meclub/master/HelloClub/HelloClub.ino).
+
 ## Step two: paste
 
 Run the Arduino IDE:
