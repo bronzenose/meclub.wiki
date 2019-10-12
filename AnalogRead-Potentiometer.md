@@ -8,18 +8,19 @@ A _potentiometer_ ('pot' for short) makes a variable voltage for us to measure.
 
 Find a potentiometer and three cables with jumper sockets on one end.
 
-![Soldered pot](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-jumpers-soldered.jpg)
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-jumpers-soldered.jpg"  height="300">
 
 Use wire strippers to strip the ends that *don't* have the little jumper plugs and solder the stripped ends to the three pins of a potentiometer.
 
-![Soldered pot](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-soldered.jpg)
-
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-soldered.jpg"  height="300">
 
 We're going to use a _shield_ instead of a _breadboard_.  Our shield is an _ESP12E Motor Shield HW-588_.
 
-![NodeMCU and Shield](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-And-MotorShieldHW-588.jpg).
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg"  height="300">
 
-Insert your NodeMCU into the shield **the right way round**.  
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-And-MotorShieldHW-588.jpg"  height="300">
+
+Insert your NodeMCU into the shield **the right way round** like this one: 
 
 When you are making your circuit, read the labels on the shield, not the ones on the NodeMCU.
 
