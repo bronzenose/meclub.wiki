@@ -2,7 +2,7 @@ We're going to make the LED flash speed change by turning a knob.
 
 A _potentiometer_ ('pot' for short) will make a variable _analog voltage_ for us to measure.
 
-We convert _analog voltages_ into numbers is a program using the `analogRead(A0)` command.
+We convert _analog voltages_ into numbers in our program using the `analogRead(A0)` command.
 
 Here's a picture of the finished setup.
 
