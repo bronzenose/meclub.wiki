@@ -2,10 +2,8 @@ We convert _analog voltages_ into numbers using the `analogRead(A0)` command.
 
 A _potentiometer_ ('pot' for short) makes a variable voltage for us to measure.
 
-![Soldered pot](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-soldered.png)
+![Soldered pot](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-soldered.jpg)
 
-
-![Pot on A0 breadboard view](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/potentiometer-a0_bb.png)
 
 We're going to use a _shield_ instead of a _breadboard_.  Our shield is an _ESP12E Motor Shield HW-588_.
 
