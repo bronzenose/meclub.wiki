@@ -14,11 +14,15 @@ Use wire strippers to strip the ends that *don't* have the little jumper plugs a
 
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-soldered.jpg"  height="300">
 
-We're going to use a _shield_ instead of a _breadboard_.  Our shield is an _ESP12E Motor Shield HW-588_.
+Shove the NodeMCU into the motor shield.  Here are the two parts.
+
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-And-MotorShieldHW-588.jpg"  height="300">
+
+
+It should look like this (without the batteries and pot):
 
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg"  height="300">
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-And-MotorShieldHW-588.jpg"  height="300">
 
 Insert your NodeMCU into the shield **the right way round** like this one: 
 
