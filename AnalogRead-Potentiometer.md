@@ -1,6 +1,6 @@
 Here's a picture of the finished circuit.
 
-![NodeMCU in Shield with pot on A0](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg){:height="10%" width="10%"}.
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg"  height="50">
 
 We convert _analog voltages_ into numbers using the `analogRead(A0)` command.
 
