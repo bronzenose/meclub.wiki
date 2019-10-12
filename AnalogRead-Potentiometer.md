@@ -1,6 +1,6 @@
 We're going to make the LED flash speed change by turning a knob.  Here's a picture of the finished setup.
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg"  height="300">
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg"  height="200">
 
 We convert _analog voltages_ into numbers using the `analogRead(A0)` command.
 
@@ -24,11 +24,26 @@ Insert your NodeMCU into the shield **the right way round** like this one:
 
 When you are making your circuit, read the labels on the shield (circled in red), not the ones on the NodeMCU (crossed out in red).
 
-![NodeMCU in Shield with pot on A0](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-And-MotorShieldHW-588-Screen.jpg).
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-And-MotorShieldHW-588-Screen.jpg" height="300">
 
-Take at least one of the batteries out of your battery holder before you start building the circuit so that you don't accidentally damage the microcontroller.
+Now plug in the potentiometer.
 
-Make sure you use the pin labeled `3V3` and **not** the one labeled `VIN`.  `3V3` means `3.3 Volts` which is the most we can apply to `A0` without damaging it.  `VIN` will be a bit over 5V which is not nearly enough to hurt a person but it's enough to damage our microcontroller.
+The wire from the middle pin goes to the shield pin labeled `A0`.
+
+The other two wires go to `G` and `3V3`.  G means _Ground_ which is 0V and 3V3 means 3.3V.  Make sure you use the pin labeled `3V3` and **not** the one labeled `VIN`.  Using `VIN` could damage your microcontroller.
+
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-a0-hookup.jpg"  height="300">
+
+Now for the batteries.  Take at least one of the batteries out of your battery holder before you start building the circuit so that you don't accidentally damage the microcontroller.
+
+Use a screwdriver to loosen the screws at the edge of the shield labeled `GND` and `VIN`.  Tighten the screws to fasten the red wire to `VIN` and `GND`v
+
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/MotorShield-BatteryHookup.jpg"  height="300">
+
+The finished thing should look like this:
+
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg"  height="400">
+
 
 # Make The Knob Change The Flash Speed
 
