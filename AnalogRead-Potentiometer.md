@@ -14,19 +14,15 @@ Use wire strippers to strip the ends that *don't* have the little jumper plugs a
 
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-soldered.jpg"  height="300">
 
-Shove the NodeMCU into the motor shield.  Here are the two parts.
+Find your NodeMCU and a _motor shield_.  Here are the two parts:
 
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-And-MotorShieldHW-588.jpg"  height="300">
 
-
-It should look like this (without the batteries and pot):
-
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg"  height="300">
-
-
 Insert your NodeMCU into the shield **the right way round** like this one: 
 
-When you are making your circuit, read the labels on the shield, not the ones on the NodeMCU.
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588.jpg"  height="300">
+
+When you are making your circuit, read the labels on the shield (circled in red), not the ones on the NodeMCU (crossed out in red).
 
 ![NodeMCU in Shield with pot on A0](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-And-MotorShieldHW-588-Screen.jpg).
 
