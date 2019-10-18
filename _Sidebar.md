@@ -5,5 +5,8 @@
 5) [[AnalogRead Potentiometer Code]]
 6) [[AnalogRead AnalogWrite]]
 
+----
+
 Help:
-Compile and Upload Over Wifi
+
+[[Compile and Upload Over Wifi]]
