@@ -6,7 +6,7 @@ We convert _analog voltages_ into numbers in our program using the `analogRead(A
 
 Here's a picture of the finished setup.
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg"  height="200">
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg"  height="200" align="right">
 
 Find a potentiometer and three cables with jumper sockets on one end.
 
