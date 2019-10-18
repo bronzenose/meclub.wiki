@@ -28,7 +28,12 @@ Use wire strippers to strip the ends that *don't* have the little jumper plugs. 
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/cutting-jumpers-in-half.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-stripped-splayed.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-stripped-tidy.jpg"  height="200"> |
 
- and solder the stripped ends to the three pins of a potentiometer.
+Push the wires through the three holes in the potentiometer.  The bare wires should stick out of the back and the long wires should be on the same side as the knob.  If you have trouble getting all three through, just do one and solder it in place; then do the next and so on.  Solder all three wires in place.  Solder from the back.
+
+| Push wires in | Solder from back | Done! |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-through-pot-holes.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-through-pot-holes-for-solder.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-soldered.jpg"  height="200"> |
+
 
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-soldered.jpg"  height="300" align="left">
 
