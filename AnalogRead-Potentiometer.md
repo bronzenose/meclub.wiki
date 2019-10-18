@@ -9,16 +9,16 @@ We convert _analog voltages_ into numbers in our program using `rAnalogReadA0()`
 
 Here's a picture of the finished setup.
 
-## Solder Female Jumper Wires to a Potentiometer
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-jumpers-soldered.jpg"  height="150" align="right">
-
-Here's a photo of what we're making.
-
 You'll need to gather jumper wires, wire cutters and some wire strippers.
 
 | Potentiometers | Jumpers and cutters | Wire Strippers |
 |---|---|---|
 |<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/bag-of-potentiometers.jpg"  height="150"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ribbon-cable-wire-cutters.jpg"  height="150"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/wire-strippers.jpg"  height="150"> |
+
+## Solder Female Jumper Wires to a Potentiometer
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-jumpers-soldered.jpg"  height="150" align="right">
+
+Here's a photo of what we're making.
 
 Find a potentiometer and *three* wires with jumper sockets (the 'female' type) on one end.  You may need to peel them away from a bigger ribbon.  Leave the three stuck together if you can.  Cut the wires approximately in half.  You might find someone else has a spare set after they cut theirs in half.
 
