@@ -117,17 +117,14 @@ We must tell the IDE how to find the hardware we want to send the code to.  Ardu
 
 ![Arduino IDE Tools Port](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-Tools-Port.png)
 
-You'll need your **OTA programming password** for the next step.
+You'll need your **OTA programming password** for the next step.  It's the first two letters of your name (first letter is a CAPITAL letter) then `OTA1884` then the rest of your name.
 
-Now that the Arduino IDE knows where to send the compiled program, upload ![Arduino IDE Tools Port](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-Toolbar-Upload.png)
- it.
+Upload ![Arduino IDE Tools Port](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-Toolbar-Upload.png) your compiled program.
 
-You should be prompted for your password at least once.  Enter your OTA programming password.
+Enter your OTA programming password if asked.  It's the first two letters of your name (first letter is a CAPITAL letter) then `OTA1884` then the rest of your name.
 
 You should see red dots and after it's done (this is easy to miss) it says "uploaded" in the bar between the program and the message window.
 
 ![Arduino IDE Tools Port](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-WiFiUpload.png)
 
 After receiving the program, the microcontroller resets itself.  This usually interrupts the WiFi connection with your laptop.  If your microcontroller has no flashing lights, reconnect your laptop to `<yourname>` WiFi.
-
-If everything went right, you should see faster flashing lights.  Well done!  You reprogrammed a microcontroller!  Now it's _really_ yours!
