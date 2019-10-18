@@ -70,7 +70,7 @@ Now that we have that variable for the speed, we don't want it to flash _too_ fa
     }
 ```
 
-All the changes together look like this.  I have marked the changes with `<---` in blue.
+All the changes together look like this.  I have marked the changes with comments `\\ <---`.
 
 ```ino
 void loop() {
