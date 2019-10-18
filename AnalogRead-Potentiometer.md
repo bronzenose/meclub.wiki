@@ -14,15 +14,19 @@ Here's a picture of the finished setup.
 
 Here's a photo of what we're making.
 
-Find a potentiometer and three cables with jumper sockets (the 'female' type) on one end.
-
 Here are jumper wires and wire cutters, a close-up of male and female jumpers and some wire strippers.
 
 | Potentiometers | Jumpers and cutters | Male (orange/yellow) and Female | Wire Strippers |
 |---|---|---|---|
 |<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/bag-of-potentiometers.jpg"  height="150"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ribbon-cable-wire-cutters.jpg"  height="150"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-male-and-female.jpg"  height="150">  | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/wire-strippers.jpg"  height="150"> |
 
----
+Find a potentiometer and *three* wires with jumper sockets (the 'female' type) on one end.  You may need to peel them away from a bigger ribbon.  Leave the three stuck together if you can.  Cut the wires approximately in half.  You might find someone else has a spare set after they cut theirs in half.
+
+| Cut a set of three in half | Strip ¼" | Twist ends neatly |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/cutting-jumpers-in-half.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-stripped-splayed.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-stripped-tidy.jpg"  height="200"> |
+
+
 
 Use wire strippers to strip the ends that *don't* have the little jumper plugs and solder the stripped ends to the three pins of a potentiometer.
 
