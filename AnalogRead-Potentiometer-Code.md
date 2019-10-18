@@ -10,14 +10,19 @@ Compile and upload the program ([[see instructions|https://github.com/bronzenose
 
 # The Other Way
 
-You'll need a new version of the `HelloClub` program (I had to fix some bugs).  [Here is the correct HelloClub code](https://raw.githubusercontent.com/bronzenose/meclub/master/HelloClubFlashPot/HelloClub.ino).  Load your old HelloClub into Arduino IDE or create a new program.  Copy all that new code and paste it over your current program (delete or replace the program you have): Select all <kbd>⌘a</kbd> copy <kbd>⌘c</kbd> switch to Arduino IDE, select all <kbd>⌘a</kbd> and replace it by pasting <kbd>⌘v</kbd>.
+## Start with the Right Program
 
+You'll need a new version of the `HelloClub` program (I had to fix some bugs).  [Here is the correct `HelloClub` code](https://raw.githubusercontent.com/bronzenose/meclub/master/HelloClubFlashPot/HelloClub.ino).  Load your old `HelloClub` into Arduino IDE or create a new program.  Copy all that new code and paste it over your current program (delete or replace the program you have): Select all <kbd>⌘a</kbd> copy <kbd>⌘c</kbd> switch to Arduino IDE, select all <kbd>⌘a</kbd> and replace it by pasting <kbd>⌘v</kbd>.
 
-Please type in these changes.  They are only a few words to type and it's important that you type them rather than copying and pasting them because copy and paste doesn't go into your brain like typing for yourself does.
+Check that it compiles by pressing the verify button.  You should see a message in white if it worked, red if it didn't.  Ask for help if it didn't.
+
+## Edit Your Program
+
+There are only a few words to type.
 
 You should have a program uploaded to the microcontroller that makes the lights flash; and you should have been able to change how fast they flash by changing a number in the code.
 
-Now we are going to change the program so that it reads a number from the ADC on A0 and uses that to control the speed of the flashing.  This is what the last few lines of your program should look like (you might have a number other than 1000 in the line `const int iQuarterNote = (cms / 1000) % 4;`):
+Now we are going to change the program so that it reads the position of the potentiometer knob and uses that to control the speed of the flashing.  This is what the last few lines of your program should look like (you might have a number other than 1000 in the line `const int iQuarterNote = (cms / 1000) % 4;`):
 
 ```ino
 void loop() {
@@ -38,32 +43,31 @@ void loop() {
 }
 ```
 
-We are going to add a line to read the position of the knob.  I happen to know that the value is always between `0` and `1,023`.  I can explain why the highest value is `1,023`. it's a fascinating story but we'll skip it for now.
+We are going to add a line to read the position of the knob.  The position is a fraction between 0.0 (turned all the way one way) and 1.0 (all the way to the other end).  When the knob is in the middle, the value is about 0.5.
 
-The Arduino knows the names of certain pins on the microcontroller.  That's a big part of what we told it about when we installed those boards.  Pretty much all Arduino boards that have ADCs call them A0, A1, A2 and so on.  We only have one ADC and it's called A0 (in computing we like to start counting at zero).  Here's what we'd write to tell the microcontroller to perform an Analog To Digital Conversion (to 'read the ADC'):
-
-```ino
-    analogRead(A0);
-```
-
-This reads the value and immediately forgets it.  We'd like to remember it and use it to set the flashing light.  We remember the value in a _variable_.  The computer language we're using is called C++ and in C++ you have to say what sort of things we want to store in our variable.  It could be a letter of the alphabet or a whole number or a number with a decimal point.  In our case it's a whole number, one that could be quite big, which C++ calls `long` instead of _quite big_.  So here we say, in the C++ language: make a variable and set it to the value from the knob.
+The Arduino knows the names of certain pins on the microcontroller.  That's a big part of what we told it about when we installed those boards.  Pretty much all Arduino boards that have ADCs call them A0, A1, A2 and so on.  We only have one ADC and it's called A0 (in computing we like to start counting at zero).  Usually what we'd write `analogRead(A0);` to tell the microcontroller to perform an Analog To Digital Conversion to 'read the ADC'.  However, we share A0 with the WiFi so we use a different command that shares the ADC better:
 
 ```ino
-    long cmsOneBar = analogRead(A0);
+    rAnalogReadA0();
 ```
 
-The variable will be used to mean the length of a bar (a bar in music) which says how fast our flashing pattern is played.  We count time for length of the bar in _milliseconds_ so I called the variable `cmsOneBar`, as in: _Count of MilliSeconds for ONE BAR_.
+This reads the value and immediately forgets it.  We'd like to remember it and use it to set the speed of the flashing light.  We remember the value for the knob position in a _variable_.  The computer language we're using is called C++ and in C++ you have to say what sort of things we want to store in our variable.  It could be a letter of the alphabet or a whole number or a number with a decimal point.  In our case it's number with a decimal point which C++ calls a `float`.  So here we say, in the C++ language: make a variable and set it to the value from the knob.
 
-Now that we have that variable for the speed, we don't want it to be too fast so we test it to see if it's too small and change it to 3 if it is.
+```ino
+    float rA0 = rAnalogRead(A0);
+```
+
+Now we know the position of the knob we'll use that to work out the flash speed which we'll store in another variable.  The variable will be used to mean the length of a bar (a bar in music) which says how fast our flashing pattern is played.  We count time for length of the bar in _milliseconds_ so I called the variable `cmsOneBar`, as in: _Count of MilliSeconds for ONE BAR_.  This variable doesn't need a decimal value, so we store it in a type of variable which C++ calls a `long`.  We want the longest bar to be about half a second, which is 500 milliseconds, so we multiply the knob position by 500.  That makes a full turn into 500 (because 1.0x500.0 = 500.0) and a half turn into 250 (because 0.5x500.0 = 250.0).  You can experiment with other values like 5000 or 100.
+
+```ino
+    long cmsOneBar = (long)(500.0 * rA0);
+```
+
+Now that we have that variable for the speed, we don't want it to flash _too_ fast so we test it to see if it's too small and change it to 3 if it is.
 ```ino
     if(3 > cmsOneBar) {
         cmsOneBar = 3;
     }
-```
-
-Finally we replace the `1000` constant number with the variable value from the knob:
-```ino
-    const int iQuarterNote = (cms / cmsOneBar) % 4;
 ```
 
 All the changes together look like this:
@@ -72,12 +76,14 @@ All the changes together look like this:
 void loop() {
     server.handleClient();
     ArduinoOTA.handle();
-    const long cms = millis();
-    long cmsOneBar = analogRead(A0);
-    if(3 > cmsOneBar) {
-        cmsOneBar = 3;
+    float rA0 = rAnalogReadA0();
+    long cmsOneBar = (long)(500.0 * rA0);
+    const long cmsMin = 10;
+    if(cmsMin > cmsOneBar) {
+        cmsOneBar = cmsMin;
     }
-    const int iQuarterNote = (cms / cmsOneBar) % 4;
+    long cmsNow = millis();
+    const int iQuarterNote = (cmsNow / cmsOneBar) % 4;
     int nLedOneState = g_nLedOn;
     int nLedTwoState = g_nLedOn;
     if(1 < iQuarterNote) {
