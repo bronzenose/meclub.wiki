@@ -7,6 +7,6 @@
 
 ----
 
-Help:
+How To...
 
 [[Compile and Upload Over Wifi]]
