@@ -34,18 +34,13 @@ Push the wires through the three holes in the potentiometer.  The bare wires sho
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-through-pot-holes.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-through-pot-holes-for-solder.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-soldered.jpg"  height="200"> |
 
+## Insert Microcontroller into Shield
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-soldered.jpg"  height="300" align="left">
+Find your NodeMCU and a _motor shield_.  Install the MCU in the shield.  We will make a circuit by plugging the potentiometer into the shield.
 
-Strip about ¼".
-
-Find your NodeMCU and a _motor shield_.  Here are the two parts:
-
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-And-MotorShieldHW-588.jpg"  height="300">
-
-Insert your NodeMCU into the shield **the right way round** like this one: 
-
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588.jpg"  height="300">
+| Shield & MCU | MCU **the right way round** | Circuit (ignore wire colors)|
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-And-MotorShieldHW-588.jpg"  height="250"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588.jpg"  height="250"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-a0-hookup.jpg"  height="250"> |
 
 When you are making your circuit, read the labels on the shield (circled in red), not the ones on the NodeMCU (crossed out in red).
 
@@ -57,7 +52,6 @@ The wire from the middle pin goes to the shield pin labeled `A0`.
 
 The other two wires go to `G` and `3V3`.  G means _Ground_ which is 0V and 3V3 means 3.3V.  Make sure you use the pin labeled `3V3` and **not** the one labeled `VIN`.  Using `VIN` could damage your microcontroller.
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-a0-hookup.jpg"  height="300">
 
 Now for the batteries.  Take at least one of the batteries out of your battery holder before you start building the circuit so that you don't accidentally damage the microcontroller.
 
