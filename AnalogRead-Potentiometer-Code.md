@@ -12,7 +12,7 @@ Compile and upload the program ([[see instructions|https://github.com/bronzenose
 
 ## Start with the Right Program
 
-You'll need a new version of the `HelloClub` program (I had to fix some bugs).  [Here is the correct `HelloClub` code](https://raw.githubusercontent.com/bronzenose/meclub/master/HelloClubFlashPot/HelloClub.ino).  Load your old `HelloClub` into Arduino IDE or create a new program.  Copy all that new code and paste it over your current program (delete or replace the program you have): Select all <kbd>⌘a</kbd> copy <kbd>⌘c</kbd> switch to Arduino IDE, select all <kbd>⌘a</kbd> and replace it by pasting <kbd>⌘v</kbd>.
+You'll need a new version of the `HelloClub` program (I had to fix some bugs).  [Here is the correct `HelloClub` code](https://raw.githubusercontent.com/bronzenose/meclub/master/HelloClub/HelloClub.ino).  Load your old `HelloClub` into Arduino IDE or create a new program.  Copy all that new code and paste it over your current program (delete or replace the program you have): Select all <kbd>⌘a</kbd> copy <kbd>⌘c</kbd> switch to Arduino IDE, select all <kbd>⌘a</kbd> and replace it by pasting <kbd>⌘v</kbd>.
 
 Check that it compiles by pressing the verify button.  You should see a message in white if it worked, red if it didn't.  Ask for help if it didn't.
 
