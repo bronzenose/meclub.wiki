@@ -14,11 +14,11 @@ Here's a picture of the finished setup.
 
 Here's a photo of what we're making.
 
-Here are jumper wires and wire cutters, a close-up of male and female jumpers and some wire strippers.
+You'll need to gather jumper wires, wire cutters and some wire strippers.
 
-| Potentiometers | Jumpers and cutters | Male (orange/yellow) and Female | Wire Strippers |
-|---|---|---|---|
-|<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/bag-of-potentiometers.jpg"  height="150"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ribbon-cable-wire-cutters.jpg"  height="150"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-male-and-female.jpg"  height="150">  | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/wire-strippers.jpg"  height="150"> |
+| Potentiometers | Jumpers and cutters | Wire Strippers |
+|---|---|---|
+|<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/bag-of-potentiometers.jpg"  height="150"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ribbon-cable-wire-cutters.jpg"  height="150"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/wire-strippers.jpg"  height="150"> |
 
 Find a potentiometer and *three* wires with jumper sockets (the 'female' type) on one end.  You may need to peel them away from a bigger ribbon.  Leave the three stuck together if you can.  Cut the wires approximately in half.  You might find someone else has a spare set after they cut theirs in half.
 
