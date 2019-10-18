@@ -4,13 +4,13 @@ There are two ways to do this.  You can copy and paste the a new program and be 
 
 # The Easy Way
 
-[Here is the finished HelloClubFlashPot code](https://raw.githubusercontent.com/bronzenose/meclub/master/HelloClubFlashPot/HelloClubFlashPot.ino).  Create a new program in the Arduino IDE.  Copy all that new code and paste it over your new window (delete or replace the program outline they give you): Select all <kbd>⌘a</kbd> copy <kbd>⌘c</kbd> switch to Arduino IDE, select all <kbd>⌘a</kbd> and replace it by pasting <kbd>⌘v</kbd>.
+[Here is the finished `HelloClubFlashPot` code](https://raw.githubusercontent.com/bronzenose/meclub/master/HelloClubFlashPot/HelloClubFlashPot.ino).  Create a new program in the Arduino IDE.  Copy all that new code and paste it over your new window (delete or replace the program outline they give you): Select all <kbd>⌘a</kbd> copy <kbd>⌘c</kbd> switch to Arduino IDE, select all <kbd>⌘a</kbd> and replace it by pasting <kbd>⌘v</kbd>.
 
 Compile and upload the program ([[see instructions|https://github.com/bronzenose/meclub/wiki/Compile-and-Upload-Over-Wifi]]).  If everything worked, turning the knob should change the LEDs flash speed.
 
 # The Other Way
 
-You'll need a new version of the HelloClub program.  [Here is the correct HelloClub code](https://raw.githubusercontent.com/bronzenose/meclub/master/HelloClubFlashPot/HelloClub.ino).  Load your old HelloClub into Arduino IDE or create a new program.  Copy all that new code and paste it over your current program (delete or replace the program you have): Select all <kbd>⌘a</kbd> copy <kbd>⌘c</kbd> switch to Arduino IDE, select all <kbd>⌘a</kbd> and replace it by pasting <kbd>⌘v</kbd>.
+You'll need a new version of the `HelloClub` program (I had to fix some bugs).  [Here is the correct HelloClub code](https://raw.githubusercontent.com/bronzenose/meclub/master/HelloClubFlashPot/HelloClub.ino).  Load your old HelloClub into Arduino IDE or create a new program.  Copy all that new code and paste it over your current program (delete or replace the program you have): Select all <kbd>⌘a</kbd> copy <kbd>⌘c</kbd> switch to Arduino IDE, select all <kbd>⌘a</kbd> and replace it by pasting <kbd>⌘v</kbd>.
 
 
 Please type in these changes.  They are only a few words to type and it's important that you type them rather than copying and pasting them because copy and paste doesn't go into your brain like typing for yourself does.
