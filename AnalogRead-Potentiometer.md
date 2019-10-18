@@ -57,14 +57,13 @@ Ignore the colors of the wires.
 ## Now for the Batteries
 Find a battery holder and four batteries.  Don't put all four batteries in the holder: leave at least one of the batteries out of your battery holder to avoid an accidental short circuit.
 
-Use a screwdriver to loosen the screws at the edge of the shield labeled `GND` and `VIN`.  Tighten the screws to fasten the red wire to `VIN` and `GND`v
+Use a screwdriver to loosen the screws at the edge of the shield labeled `GND` and `VIN`.  Tighten the screws to fasten the red wire to `VIN` and `GND`.  This time the color of the wires matters.  **Red to VIN, Black to GND.**
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/MotorShield-BatteryHookup.jpg"  height="300">
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/MotorShield-BatteryHookup.jpg"  height="300" align="right">
 
 The finished thing should look like this:
 
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg"  height="400">
-
 
 # Make The Knob Change The Flash Speed
 
