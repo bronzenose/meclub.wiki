@@ -1,8 +1,9 @@
 For this first project we'll do the following:
 
 * Install the Arduino IDE, add hardware and software libraries, and configure the IDE for the particular microcontroller we're using (follow instructions in the [[IDE configuration for ESP8266|IDE configuration for ESP8266]] page);
-* Program a flashing light and change the speed by changing the program (follow instructions in the [[Intro to OTA Programming|Intro to OTA Programming]] page);
-* Read the position of a knob and change the speed of flashing with it (follow instructions in the [[AnalogRead Potentiometer Circuit]] page and [[AnalogRead Potentiometer Code]] page);
+* Program a flashing light and change the speed by changing the program: [[Intro to OTA Programming|Intro to OTA Programming]];
+* Read the position of a knob and change the speed of flashing with it: Build the circuit [[AnalogRead Potentiometer Circuit]] and edit the code [[AnalogRead Potentiometer Code]];
+* Dim the LEDs instead of flashing them: [[AnalogRead AnalogWrite]];
 * Control the speed of an electric motor based on position of the knob;
 * Display our own web page and read values from it;
 * Control the speed of two electric motors based on the web page;
