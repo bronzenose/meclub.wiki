@@ -55,11 +55,11 @@ The other two wires go to `G` and `3V3`.  G means _Ground_ which is 0V and 3V3 m
 Ignore the colors of the wires.
 
 ## Now for the Batteries
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/MotorShield-BatteryHookup.jpg"  height="300" align="right">
+
 Find a battery holder and four batteries.  Don't put all four batteries in the holder: leave at least one of the batteries out of your battery holder to avoid an accidental short circuit.
 
 Use a screwdriver to loosen the screws at the edge of the shield labeled `GND` and `VIN`.  Tighten the screws to fasten the red wire to `VIN` and `GND`.  This time the color of the wires matters.  **Red to VIN, Black to GND.**
-
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/MotorShield-BatteryHookup.jpg"  height="300" align="right">
 
 The finished thing should look like this:
 
