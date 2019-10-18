@@ -5,7 +5,7 @@ We're going to make the LED flash speed change by turning a knob.
 
 A _potentiometer_ ('pot' for short) will make a variable _analog voltage_ for us to measure.
 
-We convert _analog voltages_ into numbers in our program using the `analogRead(A0)` command.
+We convert _analog voltages_ into numbers in our program using `rAnalogReadA0()`.
 
 Here's a picture of the finished setup.
 
@@ -15,6 +15,14 @@ Here's a picture of the finished setup.
 Here's a photo of what we're making.
 
 Find a potentiometer and three cables with jumper sockets (the 'female' type) on one end.
+
+Here are jumper wires and wire cutters, a close-up of male and female jumpers and some wire strippers.
+
+| Potentiometers | Jumpers and cutters | Male (orange/yellow) and Female | Wire Strippers |
+|---|---|---|---|
+|<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/bag-of-potentiometers.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ribbon-cable-wire-cutters.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-male-and-female.jpg"  height="200">  | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/wire-strippers.jpg"  height="200"> |
+
+---
 
 Use wire strippers to strip the ends that *don't* have the little jumper plugs and solder the stripped ends to the three pins of a potentiometer.
 
