@@ -10,7 +10,7 @@ We convert _analog voltages_ into numbers in our program using the `analogRead(A
 Here's a picture of the finished setup.
 
 # Solder Female Jumper Wires to a Potentiometer
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-jumpers-soldered.jpg"  height="300">
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-jumpers-soldered.jpg"  height="300" align="right">
 
 Here's a photo of what we're making.
 
@@ -18,7 +18,7 @@ Find a potentiometer and three cables with jumper sockets (the 'female' type) on
 
 Use wire strippers to strip the ends that *don't* have the little jumper plugs and solder the stripped ends to the three pins of a potentiometer.
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-soldered.jpg"  height="300">
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-soldered.jpg"  height="300" align="left">
 
 Strip about ¼".
 
