@@ -36,23 +36,26 @@ Push the wires through the three holes in the potentiometer.  The bare wires sho
 
 ## Insert Microcontroller into Shield
 
-Find your NodeMCU and a _motor shield_.  Install the MCU in the shield.  We will make a circuit by plugging the potentiometer into the shield.
+Find your NodeMCU and a _motor shield_.  Install the MCU in the shield.  We will make a circuit by plugging the potentiometer into the shield.  When you are making your circuit, read the labels on the shield (circled in red), not the ones on the NodeMCU (crossed out in red).
 
-| Shield & MCU | MCU **the right way round** | Circuit (ignore wire colors)|
+
+| Shield & MCU | MCU **the right way round** | Read labels on shield |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-And-MotorShieldHW-588.jpg"  height="250"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588.jpg"  height="250"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-a0-hookup.jpg"  height="250"> |
+| <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-And-MotorShieldHW-588.jpg"  height="250"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588.jpg"  height="250"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-And-MotorShieldHW-588-Screen.jpg"  height="250"> |
 
-When you are making your circuit, read the labels on the shield (circled in red), not the ones on the NodeMCU (crossed out in red).
+## Now plug in the potentiometer.
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-a0-hookup.jpg" height="300" align="right">
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-And-MotorShieldHW-588-Screen.jpg" height="300" align="right">
+Ignore the colors of the wires.
 
-Now plug in the potentiometer.
-
-The wire from the middle pin goes to the shield pin labeled `A0`.
+The wire from the *middle pin* goes to the shield pin labeled `A0`.
 
 The other two wires go to `G` and `3V3`.  G means _Ground_ which is 0V and 3V3 means 3.3V.  Make sure you use the pin labeled `3V3` and **not** the one labeled `VIN`.  Using `VIN` could damage your microcontroller.
 
-Now for the batteries.  Take at least one of the batteries out of your battery holder before you start building the circuit so that you don't accidentally damage the microcontroller.
+Ignore the colors of the wires.
+
+## Now for the Batteries
+Find a battery holder and four batteries.  Don't put all four batteries in the holder: leave at least one of the batteries out of your battery holder to avoid an accidental short circuit.
 
 Use a screwdriver to loosen the screws at the edge of the shield labeled `GND` and `VIN`.  Tighten the screws to fasten the red wire to `VIN` and `GND`v
 
