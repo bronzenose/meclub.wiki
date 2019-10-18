@@ -70,18 +70,17 @@ Now that we have that variable for the speed, we don't want it to flash _too_ fa
     }
 ```
 
-All the changes together look like this:
+All the changes together look like this.  I have marked the changes with `<---` in blue.
 
 ```ino
 void loop() {
     server.handleClient();
     ArduinoOTA.handle();
-    float rA0 = rAnalogReadA0();
-    long cmsOneBar = (long)(500.0 * rA0);
-    const long cmsMin = 10;
-    if(cmsMin > cmsOneBar) {
-        cmsOneBar = cmsMin;
-    }
+    float rA0 = rAnalogReadA0();          // <--- read knob position
+    long cmsOneBar = (long)(500.0 * rA0); // <--- turn into flash speed
+    if(3 > cmsOneBar) {                   // <--- is it too fast?
+        cmsOneBar = 3;                    // <--- if so, slow it down a bit
+    }                                     // <--- we must match { with }
     long cmsNow = millis();
     const int iQuarterNote = (cmsNow / cmsOneBar) % 4;
     int nLedOneState = g_nLedOn;
