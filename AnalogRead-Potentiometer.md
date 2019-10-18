@@ -22,13 +22,13 @@ Here's a photo of what we're making.
 
 Find a potentiometer and *three* wires with jumper sockets (the 'female' type) on one end.  You may need to peel them away from a bigger ribbon.  Leave the three stuck together if you can.  Cut the wires approximately in half.  You might find someone else has a spare set after they cut theirs in half.
 
+Use wire strippers to strip the ends that *don't* have the little jumper plugs.  Twist the bare wires so they are neat and will fit through the holes on the potentiometer body.
+
 | Cut a set of three in half | Strip ¼" | Twist ends neatly |
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/cutting-jumpers-in-half.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-stripped-splayed.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-stripped-tidy.jpg"  height="200"> |
 
-
-
-Use wire strippers to strip the ends that *don't* have the little jumper plugs and solder the stripped ends to the three pins of a potentiometer.
+ and solder the stripped ends to the three pins of a potentiometer.
 
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-soldered.jpg"  height="300" align="left">
 
