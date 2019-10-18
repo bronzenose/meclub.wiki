@@ -1,3 +1,6 @@
+# Analog Read the Voltage of a Potentiometer
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg"  height="200" align="right">
+
 We're going to make the LED flash speed change by turning a knob.
 
 A _potentiometer_ ('pot' for short) will make a variable _analog voltage_ for us to measure.
@@ -6,15 +9,18 @@ We convert _analog voltages_ into numbers in our program using the `analogRead(A
 
 Here's a picture of the finished setup.
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg"  height="200" align="right">
-
-Find a potentiometer and three cables with jumper sockets on one end.
-
+# Solder Female Jumper Wires to a Potentiometer
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-jumpers-soldered.jpg"  height="300">
+
+Here's a photo of what we're making.
+
+Find a potentiometer and three cables with jumper sockets (the 'female' type) on one end.
 
 Use wire strippers to strip the ends that *don't* have the little jumper plugs and solder the stripped ends to the three pins of a potentiometer.
 
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-soldered.jpg"  height="300">
+
+Strip about ¼".
 
 Find your NodeMCU and a _motor shield_.  Here are the two parts:
 
