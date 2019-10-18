@@ -9,8 +9,8 @@ We convert _analog voltages_ into numbers in our program using the `analogRead(A
 
 Here's a picture of the finished setup.
 
-# Solder Female Jumper Wires to a Potentiometer
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-jumpers-soldered.jpg"  height="300" align="right">
+## Solder Female Jumper Wires to a Potentiometer
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-jumpers-soldered.jpg"  height="150" align="right">
 
 Here's a photo of what we're making.
 
