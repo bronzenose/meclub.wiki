@@ -1,6 +1,6 @@
-# Compile the program
+# Compile Your Program
 
-There's a button with a check mark in it in the top toolbar; press it: ![Arduino IDE Verify](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-Toolbar-Verify.png).
+There's a button in the Arduino IDE with a check mark in it in the top toolbar; press it: ![Arduino IDE Verify](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-Toolbar-Verify.png).
 
 It should think for a bit and tell you that it's "Done Compiling" like this:
 
