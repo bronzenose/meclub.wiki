@@ -17,27 +17,21 @@ An error might look like this:
 
 ## Sign In To Your Wifi Network
 
-Join the wifi with your name.  You'll need to enter your password.
-
-
+Join the wifi with your name.  You'll need to enter your WiFi password.
 
 We must tell the IDE how to find the hardware we want to send the code to.  Arduino IDE calls the path to the hardware a `Port`.  We're using WiFi so our `Port` is the WiFi with your name.  Tell Arduino to use your WiFi by using the `Tools -> Port` menu:
 
 ![Arduino IDE Tools Port](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-Tools-Port.png)
 
-You'll need your **OTA programming password** for the next step.
+You'll need your **OTA programming password** for the next step.  It's the first two letters of your name (first letter is a CAPITAL letter) and then `OTA1884` and then the rest of your name (no more capitals).
 
 Now that the Arduino IDE knows where to send the compiled program, upload ![Arduino IDE Tools Port](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-Toolbar-Upload.png)
  it.
 
-You should be prompted for your password at least once.  Enter your OTA programming password.
+Enter your OTA programming password if asked.  It's the first two letters of your name (first letter is a CAPITAL letter) and then `OTA1884` and then the rest of your name (no more capitals).
 
 You should see red dots and after it's done (this is easy to miss) it says "uploaded" in the bar between the program and the message window.
 
 ![Arduino IDE Tools Port](https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ArduinoIDE-WiFiUpload.png)
 
 After receiving the program, the microcontroller resets itself.  This usually interrupts the WiFi connection with your laptop.  If your microcontroller has no flashing lights, reconnect your laptop to `<yourname>` WiFi.
-
-If everything went right, you should see faster flashing lights.  Well done!  You reprogrammed a microcontroller!  Now it's _really_ yours!
-
-
