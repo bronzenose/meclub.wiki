@@ -2,7 +2,7 @@
 
 Start with `HelloClubFlashPot` program and `Save As` with the new name `HelloClubDimPot`.
 
-*If you don't have `HelloClubFlashPot`*, [here is the correct `HelloClubFlashPot` code](https://raw.githubusercontent.com/bronzenose/meclub/master/HelloClubFlashPot/HelloClubFlashPot.ino).  Load your old `HelloClub` into Arduino IDE or create a new program.  Copy all that new code and paste it over your current program (delete or replace the program you have): Select all <kbd>⌘a</kbd> copy <kbd>⌘c</kbd> switch to Arduino IDE, select all <kbd>⌘a</kbd> and replace it by pasting <kbd>⌘v</kbd>.  Save the program as HelloClubDimPot.
+*If you don't have `HelloClubFlashPot`*, [here is the correct `HelloClubFlashPot` code](https://raw.githubusercontent.com/bronzenose/meclub/master/HelloClubFlashPot/HelloClubFlashPot.ino).  Load your old `HelloClub` into Arduino IDE or create a new program.  Copy all that new code and paste it over your current program (delete or replace the program you have): Select all <kbd>⌘a</kbd> copy <kbd>⌘c</kbd> switch to Arduino IDE, select all <kbd>⌘a</kbd> and replace it by pasting <kbd>⌘v</kbd>.  Save the program as `HelloClubDimPot`.
 
 *Whether you had it already or just downloaded it,* check that it compiles by pressing the verify button.  You should see a message in white if it worked, red if it didn't.  Ask for help if it didn't.
 
@@ -40,7 +40,7 @@ We had to have some fancy code which worked out the flash pattern.  With analogW
 
 To turn the knob position `rA0`, which goes from 0.0 to 1.0, into a number between 0 and 1023, we multiply by 1023: `1023*rA0`.
 
-We're going to make one LED brighter as the knob goes higher and we'll make the other dimmer as the knob goes higher.  This code makes one brighter with `1023*rA0` and the other dimmer with `1023*(1.0-rA0)`:
+We're going to make one LED brighter as the knob goes higher and we'll make the other dimmer as the knob goes higher.  This code makes one brighter as the knob is turned ip with `1023*rA0` and the other dimmer at the same time with `1023*(1.0-rA0)`:
 
 ```ino
     analogWrite(g_pinLedOne, 1023*rA0);
