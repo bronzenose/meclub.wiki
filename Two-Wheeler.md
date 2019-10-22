@@ -1,3 +1,7 @@
+# Build and Program a Remote Controlled Two-Wheeler
+
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/TwoWheelerSketch.jpg"  height="400" align="right">
+
 For this first project we'll do the following:
 
 * Install the Arduino IDE, add hardware and software libraries, and configure the IDE for the particular microcontroller we're using (follow instructions in the [[IDE configuration for ESP8266|IDE configuration for ESP8266]] page);
