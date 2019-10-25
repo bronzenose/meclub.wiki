@@ -25,17 +25,17 @@ Find a potentiometer and *three* wires with jumper sockets (the 'female' type) o
 
 Use wire strippers to strip the ends that *don't* have the little jumper plugs.  Twist the bare wires so they are neat and will fit through the holes on the potentiometer body.
 
-| Cut a set of three in half | Strip ¼" | Twist ends neatly |
+---
+
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/cutting-jumpers-in-half.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-stripped-splayed.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-stripped-tidy.jpg"  height="200"> |
+| Cut a set of three in half | Strip ¼" | Twist ends neatly |
 
 Push the wires through the three holes in the potentiometer.  The bare wires should stick out of the back and the long wires should be on the same side as the knob.  If you have trouble getting all three through, just do one and solder it in place; then do the next and so on.  Solder all three wires in place.  Solder from the back.
 
 | Push wires in | Solder from back | Done! |
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-through-pot-holes.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-through-pot-holes-for-solder.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-soldered.jpg"  height="200"> |
-
-<div style="page-break-after: always;"></div>
 
 ## Insert Microcontroller Into Shield
 
