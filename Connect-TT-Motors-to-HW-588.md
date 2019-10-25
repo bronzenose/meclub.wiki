@@ -34,13 +34,19 @@ Strip about a quarter of an inch of both ends of all four wires (strip **eight**
 
 We have three kinds of wire strippers. Use whichever you like best.  The red Radioshack strippers are "self adjusting" so you don't need to worry about how thick your wire is.  The other two depend on you putting the wire in the right place for its diameter.
 
+### Self-Adjusting Strippers
+
 | Open the handles | Pinch | Squeeze Hard |
 | :---: | :---: | :---: |
 | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-radioshack-strippers-0.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-radioshack-strippers-1.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-radioshack-strippers-2.jpg"  height="200"> |
 
+### Red Strippers
+
 | Red strippers | Use Hole "22" | Squeeze then Pull Wire |
 | :---: | :---: | :---: |
 | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/wire-strippers-chp.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-chp-strippers-0.jpg"  height="200"> | That takes two hands so I don't have a photo! :smiley:  |
+
+### Blue Strippers
 
 | Blue strippers | Use Smallest Hole | Squeeze Hard |
 | :---: | :---: | :---: |
@@ -71,9 +77,9 @@ Find a small screwdriver.  Flat head (- shaped) or phillips (+ shaped). Use the 
 
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/small-screwdrivers.jpg"  height="200">
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/motorshield-motor-screw-terminals.jpg"  height="200" align="right">
-
 When you use a screwdriver, push down firmly as you turn.  If you don't push down firmly then the screwdriver lifts out of the slots and mangles the top of the screw.
+
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/motorshield-motor-screw-terminals.jpg"  height="200" align="right">
 
 Take two wires from one motor and screw them into the two leftmost screw terminals (the ones with yellow wires in the picture).  It doesn't matter which way round they go.  Use the screwdriver to loosen the screws and then insert the wire.
 
