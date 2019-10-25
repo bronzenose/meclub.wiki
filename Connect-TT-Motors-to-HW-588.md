@@ -3,8 +3,8 @@
 
 We're going to make a two-wheel remote truck like this one.  Yours will have bigger wheels.
 
-1) Solder wires to the motors;
-2) Then screw the wires into the motor driver shield;
+1) Solder Wires to the Motors;
+2) Screw Wires into Motor Shield;
 3) Add the batteries (if you haven't already); and
 4) Program with a remote control program.
 
@@ -63,5 +63,22 @@ The motors have solder tabs on one side.  The tabs have little holes in them for
 
 Wiggle the hooked ends of the wires into the solder tabs on the motors.  They should lead away from the yellow end of the motor so that they don't accidentally touch the metal case of the motor.
 
+Now solder them in place.
 
+# 2 Screw Wires into Motor Shield;
+
+Find a small screwdriver.  Flat head (- shaped) or phillips (+ shaped). Use the biggest screwdriver that will fit.
+
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/small-screwdrivers.jpg"  height="200">
+
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/motorshield-motor-screw-terminals.jpg"  height="200" align="right">
+
+When you use a screwdriver, push down firmly as you turn.  If you don't push down firmly then the screwdriver lifts out of the slots and mangles the top of the screw.
+
+Take two wires from one motor and screw them into the two leftmost screw terminals (the ones with yellow wires in the picture).  It doesn't matter which way round they go.  Use the screwdriver to loosen the screws and then insert the wire.
+
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/screwdriver-screw-terminal.jpg"  height="200" align="left">
+
+
+Tighten the screw down on the wire.  Give the wire a tug: it should not come out.  If it comes out, try again and tighten a little harder.
 
