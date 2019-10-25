@@ -25,11 +25,11 @@ Collect the following supplies:
 
 ## Cut and strip four pieces of wire
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/tt-motor-wire-length.jpg"  height="200" align="right">
+| <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/tt-motor-wire-length.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/strip-quarter-inch-solid-core.jpg"  height="200" align="left">
+ |
 
 Cut four pieces of wire (2 wires for each of 2 motors = 4 wires).  They should be about as long as the battery holder and motor together (about 5 inches).
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/strip-quarter-inch-solid-core.jpg"  height="200" align="left">
 
 Strip about a quarter of an inch of both ends of all four wires (strip **eight** ends).
 
