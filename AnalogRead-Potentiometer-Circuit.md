@@ -55,7 +55,7 @@ The other two wires go to `G` and `3V3`.  G means _Ground_ which is 0V and 3V3 m
 Ignore the colors of the wires.
 
 ## Now for the Batteries
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/MotorShield-BatteryHookup.jpg"  height="300" align="right">
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/MotorShield-BatteryHookup.jpg"  height="200" align="right">
 
 Find a battery holder and four batteries.  Don't put all four batteries in the holder: leave at least one of the batteries out of your battery holder to avoid an accidental short circuit.
 
@@ -63,5 +63,5 @@ Use a screwdriver to loosen the screws at the edge of the shield labeled `GND` a
 
 The finished thing should look like this:
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg"  height="400">
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg"  height="250" align="right">
 
