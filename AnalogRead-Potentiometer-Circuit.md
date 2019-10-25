@@ -16,6 +16,7 @@ You'll need to gather jumper wires, wire cutters and some wire strippers.
 |<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/bag-of-potentiometers.jpg"  height="150"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ribbon-cable-wire-cutters.jpg"  height="150"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/wire-strippers.jpg"  height="150"> |
 
 ## Solder Female Jumper Wires to a Potentiometer
+
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-jumpers-soldered.jpg"  height="125" align="right">
 
 Here's a photo of what we're making.
@@ -35,6 +36,7 @@ Push the wires through the three holes in the potentiometer.  The bare wires sho
 | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-through-pot-holes.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/jumpers-through-pot-holes-for-solder.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-soldered.jpg"  height="200"> |
 
 <div style="page-break-after: always;"></div>
+
 ## Insert Microcontroller Into Shield
 
 Find your NodeMCU and a _motor shield_.  Install the MCU in the shield.  We will make a circuit by plugging the potentiometer into the shield.  When you are making your circuit, read the labels on the shield (circled in red), not the ones on the NodeMCU (crossed out in red).
