@@ -63,6 +63,9 @@ Use a screwdriver to loosen the screws at the edge of the shield labeled `GND` a
 
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg"  height="250" align="right">
 
-The finished thing should look like this:
+The finished thing should look like this photo.  Now you can learn about how to write a program to read the position of the knob [[AnalogRead Potentiometer Code]] or you can skip the programming and just see if it works ([[the easy way|https://github.com/bronzenose/meclub/wiki/AnalogRead-Potentiometer-Code#The-Easy-Way]]).
 
+The easy way [Here is the finished `HelloClubFlashPot` code](https://raw.githubusercontent.com/bronzenose/meclub/master/HelloClubFlashPot/HelloClubFlashPot.ino).  Create a new program in the Arduino IDE.  Copy all that new code and paste it over your new window (delete or replace the program outline they give you): Select all <kbd>⌘a</kbd> copy <kbd>⌘c</kbd> switch to Arduino IDE, select all <kbd>⌘a</kbd> and replace it by pasting <kbd>⌘v</kbd>.
+
+Compile and upload the program ([[see instructions|https://github.com/bronzenose/meclub/wiki/Compile-and-Upload-Over-Wifi]]).  If everything worked, turning the knob should change the LEDs flash speed.
 
