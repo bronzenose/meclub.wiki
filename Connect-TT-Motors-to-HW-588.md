@@ -78,11 +78,11 @@ Find a small screwdriver.  Flat head (shaped like -) or phillips (shaped like +)
 
 When you use a screwdriver, push down firmly as you turn.  If you don't push down firmly then the screwdriver lifts out of the slots and mangles the top of the screw.
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/motorshield-motor-screw-terminals.jpg"  height="200" align="right">
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/motorshield-motor-screw-terminals.jpg"  height="200" align="left">
 
 Take two wires from one motor and screw them into the two leftmost screw terminals (the ones with yellow wires in the picture).  It doesn't matter which way round they go.  Use the screwdriver to loosen the screws and then insert the wire.
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/screwdriver-screw-terminal.jpg"  height="200" align="left">
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/screwdriver-screw-terminal.jpg"  height="200" align="right">
 
 Tighten the screw down on the wire.  Give the wire a tug: it should not come out.  If it comes out, try again and tighten a little harder.
 
