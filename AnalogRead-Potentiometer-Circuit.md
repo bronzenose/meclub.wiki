@@ -9,11 +9,12 @@ We convert _analog voltages_ into numbers in our program using `rAnalogReadA0()`
 
 Here's a picture of the finished setup.
 
-You'll need to gather jumper wires, wire cutters and some wire strippers.
+You'll need to gather one potentiometer, three jumper wires, wire cutters and some wire strippers.
 
-| Potentiometers | Jumpers and cutters | Wire Strippers |
-|---|---|---|
+| | | |
+|:---:|:---:|:---:|
 |<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/bag-of-potentiometers.jpg"  height="150"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ribbon-cable-wire-cutters.jpg"  height="150"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/wire-strippers.jpg"  height="150"> |
+| Potentiometers | Jumpers and cutters | Wire Strippers |
 
 ## Solder Female Jumper Wires to a Potentiometer
 
