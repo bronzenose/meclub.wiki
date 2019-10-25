@@ -86,14 +86,12 @@ Tighten the screw down on the wire.  Give the wire a tug: it should not come out
 Make sure at least one battery is missing before you work with the battery holder.  Do not put all four batteries into the holder until you have made a circuit with the loose red and black wires.  
 If you have already hooked up the batteries then you can skip this.  Otherwise, now is the time to screw in the battery wires.  This time **the colors matter**: BLACK on the OUTSIDE (the rightmost screw terminal), RED NEXT to black.
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/header-jumper.jpg"  height="200" align="right">
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/header-jumpers.jpg"  height="200" align="right">
 
 The motor shield allows us to use different power for the motors and the microcontroller, or use the same for both.  We will to use the same for both.  To do that, we join the two power circuits using a **jumper**.  
 
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/motorshield-jumper-wide.jpg"  height="200"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/motorshield-jumper-close.jpg"  height="200">
 
-
-
-
 4) Program with a remote control program.
 
+This is a bit of a chore so come to me and I'll program it for you.  The source code, [`WiFiTruck`](https://github.com/bronzenose/meclub/tree/master/TwoWheeler/WiFiRCTruck) is here on github for downloading.
