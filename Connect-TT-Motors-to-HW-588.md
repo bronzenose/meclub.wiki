@@ -40,7 +40,7 @@ We have three kinds of wire strippers. Use whichever you like best.  The red Rad
 
 | Red strippers | Use Hole "22" | Squeeze then Pull Wire |
 | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/wire-strippers-chp.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-chp-strippers-0.jpg"  height="200"> |
+| <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/wire-strippers-chp.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-chp-strippers-0.jpg"  height="200"> | That takes two hands so I don't have a photo! :smiley:  |
 
 | Blue strippers | Use Smallest Hole | Squeeze Hard |
 | :---: | :---: | :---: |
