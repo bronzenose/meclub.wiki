@@ -28,7 +28,20 @@ Cut four pieces of wire (2 wires for each of 2 motors = 4 wires).  They should b
 
 Strip about a quarter of an inch of both ends of all four wires (strip **eight** ends).
 
-## Bend 4 Hooks
+## How to Strip Wire
+
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/wire-strippers.jpg"  height="200" align="right">
+
+We have three kinds of wire strippers. Use whichever you like best.  The red Radioshack strippers are "self adjusting" so you don't need to worry about how thick your wire is.  The other two depend on you putting the wire in the right place for its diameter.
+
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-radioshack-strippers-0.jpg"  height="200"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-radioshack-strippers-1.jpg"  height="200"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-radioshack-strippers-2.jpg"  height="200">
+
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/wire-strippers-chp.jpg"  height="200"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-chp-strippers-0.jpg"  height="200"> 
+
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/wire-strippers-stripmaster.jpg"  height="200"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-stripmaster-strippers-0.jpg"  height="200"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-stripmaster-strippers-1.jpg"  height="200"> 
+
+
+## Bend Four Hooks
 
 Bend a hook in **one** end of **each** wire (bend **four** hooks).
 
