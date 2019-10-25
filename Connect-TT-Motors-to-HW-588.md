@@ -16,10 +16,7 @@ Collect the following supplies:
 * Wire (any colors, but two colors is helpful).  The wire should be "22AWG solid core" on rolls as pictured.
 * One Battery holder
 
-| Motors & Wheels | Wire & Battery Holder |
-| :---: |  :---: |
-| <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/tt-motors-and-wheels.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/tt-motors-hookup-supplies.jpg"  height="200"> | 
-
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/tt-motors-and-wheels.jpg"  height="200"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/tt-motors-hookup-supplies.jpg"  height="200">
 
 # 1 Solder wires to the motors
 
