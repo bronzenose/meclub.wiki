@@ -74,7 +74,7 @@ Take two wires from one motor and screw them into the two leftmost screw termina
 
 Tighten the screw down on the wire.  Give the wire a tug: it should not come out.  If it comes out, try again and tighten a little harder.
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/small-screwdrivers.jpg"  height="200"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/motorshield-motor-screw-terminals.jpg"  height="200" align="left"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/screwdriver-screw-terminal.jpg"  height="200">
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/small-screwdrivers.jpg"  height="200"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/motorshield-motor-screw-terminals.jpg"  height="200"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/screwdriver-screw-terminal.jpg"  height="200">
 
 # 3 Add the Batteries and Jumper
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/MotorShield-BatteryHookup.jpg"  height="200" align="right">
