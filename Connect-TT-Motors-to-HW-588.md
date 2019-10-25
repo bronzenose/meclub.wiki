@@ -88,7 +88,7 @@ If you have already hooked up the batteries then you can skip this.  Otherwise, 
 
 The motor shield allows us to use different power for the motors and the microcontroller, or use the same for both.  We will to use the same for both.  To do that, we join the two power circuits using a **jumper**.  
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/header-jumpers.jpg"  height="100" align="right"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/motorshield-jumper-wide.jpg"  height="200"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/motorshield-jumper-close.jpg"  height="200">
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/header-jumpers.jpg"  height="100"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/motorshield-jumper-wide.jpg"  height="200"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/motorshield-jumper-close.jpg"  height="200">
 
 # 4 Program with a remote control program.
 
