@@ -34,11 +34,17 @@ Strip about a quarter of an inch of both ends of all four wires (strip **eight**
 
 We have three kinds of wire strippers. Use whichever you like best.  The red Radioshack strippers are "self adjusting" so you don't need to worry about how thick your wire is.  The other two depend on you putting the wire in the right place for its diameter.
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-radioshack-strippers-0.jpg"  height="200"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-radioshack-strippers-1.jpg"  height="200"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-radioshack-strippers-2.jpg"  height="200">
+| Open the handles | Pinch | Squeeze Hard |
+| :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-radioshack-strippers-0.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-radioshack-strippers-1.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-radioshack-strippers-2.jpg"  height="200"> |
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/wire-strippers-chp.jpg"  height="200"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-chp-strippers-0.jpg"  height="200"> 
+| Red strippers | Use Hole "22" | Squeeze then Pull Wire |
+| :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/wire-strippers-chp.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-chp-strippers-0.jpg"  height="200"> |
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/wire-strippers-stripmaster.jpg"  height="200"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-stripmaster-strippers-0.jpg"  height="200"> <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-stripmaster-strippers-1.jpg"  height="200"> 
+| Blue strippers | Use Smallest Hole | Squeeze Hard |
+| :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/wire-strippers-stripmaster.jpg"  height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-stripmaster-strippers-0.jpg" height="200"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/using-stripmaster-strippers-1.jpg"  height="200"> |
 
 
 ## Bend Four Hooks
