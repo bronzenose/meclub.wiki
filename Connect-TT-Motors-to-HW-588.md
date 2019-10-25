@@ -12,7 +12,7 @@ We're going to make a two-wheel remote truck like this one.  Yours will have big
 
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/tt-motors-and-wheels.jpg"  height="200" align="right">
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/tt-motors-hookup-supplies.jpg"  height="200" align="left">
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/tt-motors-hookup-supplies.jpg"  height="200" align="right">
 
 Collect the following supplies:
 
@@ -29,7 +29,7 @@ Collect the following supplies:
 
 Cut four pieces of wire (2 wires for each of 2 motors = 4 wires).  They should be about as long as the battery holder and motor together (about 5 inches).
 
-<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/strip-quarter-inch-solid-core.jpg"  height="200" align="right">
+<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/strip-quarter-inch-solid-core.jpg"  height="200" align="left">
 
 Strip about a quarter of an inch of both ends of all four wires (strip **eight** ends).
 
