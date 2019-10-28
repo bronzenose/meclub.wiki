@@ -3,7 +3,7 @@ Now we'll make the LEDs dim and brighten instead of flashing.  This is just like
 # The Easy Way
 The _other_ way (just below) is very, very easy but if you have any trouble, try this.
 
-(Here is the finished `HelloClubDimPot` code)[https://raw.githubusercontent.com/bronzenose/meclub/master/HelloClubDimPot/HelloClubDimPot.ino].  Create a new program in the Arduino IDE and copy and paste the new code.  Save it as `HelloClubDimPot` and
+[Here is the finished `HelloClubDimPot` code](https://raw.githubusercontent.com/bronzenose/meclub/master/HelloClubDimPot/HelloClubDimPot.ino).  Create a new program in the Arduino IDE and copy and paste the new code.  Save it as `HelloClubDimPot` and
 
 # The Other Way
 Currently your main loop looks something like this:
