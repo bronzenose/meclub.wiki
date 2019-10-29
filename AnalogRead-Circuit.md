@@ -1,4 +1,7 @@
-# Potentiometer Circuit
+** We're going to build a circuit for a microcontroller to read the position of a potentiometer.**
+
+---
+
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg"  height="200" align="right">
 
 We're going to make the LED flash speed change by turning a knob.
