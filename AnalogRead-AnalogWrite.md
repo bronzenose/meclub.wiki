@@ -1,4 +1,6 @@
-# Dim Instead of Flash
+**We're going to make the LEDs brighten and dim instead of flash.**
+
+---
 
 Now we'll make the LEDs dim and brighten instead of flashing.  This is just like making a motor go faster or slower so once we can dim an LED we can change the speed of a motor.
 
