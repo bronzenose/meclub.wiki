@@ -2,21 +2,21 @@
 
 There are two ways to do this.  You can copy and paste the a new program and be done or you can change the old program by hand yourself.  You'll understand better if you change the code yourself **but** if you find it frustrating then just copy the new code.
 
-# The Easy Way
+## The Easy Way
 
 [Here is the finished `HelloClubFlashPot` code](https://raw.githubusercontent.com/bronzenose/meclub/master/HelloClubFlashPot/HelloClubFlashPot.ino).  Create a new program in the Arduino IDE.  Copy all that new code and paste it over your new window (delete or replace the program outline they give you): Select all <kbd>⌘a</kbd> copy <kbd>⌘c</kbd> switch to Arduino IDE, select all <kbd>⌘a</kbd> and replace it by pasting <kbd>⌘v</kbd>.
 
 Compile and upload the program ([[see instructions|https://github.com/bronzenose/meclub/wiki/Compile-and-Upload-Over-Wifi]]).  If everything worked, turning the knob should change the LEDs flash speed.
 
-# The Other Way
+## The Other Way
 
-## Start with the Right Program
+### Start with the Right Program
 
 You'll need a new version of the `HelloClub` program (I had to fix some bugs).  [Here is the correct `HelloClub` code](https://raw.githubusercontent.com/bronzenose/meclub/master/HelloClub/HelloClub.ino).  Load your old `HelloClub` into Arduino IDE or create a new program.  Copy all that new code and paste it over your current program (delete or replace the program you have): Select all <kbd>⌘a</kbd> copy <kbd>⌘c</kbd> switch to Arduino IDE, select all <kbd>⌘a</kbd> and replace it by pasting <kbd>⌘v</kbd>.
 
 Check that it compiles by pressing the verify button.  You should see a message in white if it worked, red if it didn't.  Ask for help if it didn't.
 
-## Edit Your Program
+### Edit Your Program
 
 There are only a few words to type.
 
