@@ -1,4 +1,4 @@
-Now that you have installed and configured the IDE (if you haven't, see [[IDE configuration for ESP8266]]) you are ready to claim your microcontroller by programming it to flash a different pattern.
+Now that you have installed and configured the IDE (if you haven't, see [[IDE configuration]]) you are ready to claim your microcontroller by programming it to flash a different pattern.
 
 # Passwords in Email
 
