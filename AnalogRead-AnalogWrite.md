@@ -38,7 +38,7 @@ void loop() {
      */
 
     digitalWrite(g_pinLedOne, nLedOneState);   // <--- turn one LED on or off
-    digitalWrite(g_pinLedTwo, nLedTwoState);
+    digitalWrite(g_pinLedTwo, nLedTwoState);   // <--- turn other LED on or off
 }
 ```
 
