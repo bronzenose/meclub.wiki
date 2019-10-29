@@ -1,4 +1,7 @@
-# Connect TT Motors to Motor Shield
+**We're going to connect TT motors to the motor shield.**
+
+---
+
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/TwoWheelerSketch.jpg"  height="200" align="right">
 
 We're going to make a two-wheel remote truck like this one.  Yours will have bigger wheels.
