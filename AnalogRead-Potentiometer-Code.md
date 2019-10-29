@@ -29,7 +29,7 @@ void loop() {
 	server.handleClient();
 	ArduinoOTA.handle();
 	const long cms = millis();
-	const int iQuarterNote = (cms / 1000) % 4;
+	const int iQuarterNote = (cms / 1000) % 4;  // <--- 1000 is the speed
 	int nLedOneState = g_nLedOn;
 	int nLedTwoState = g_nLedOn;
 	if(1 < iQuarterNote) {
@@ -81,18 +81,8 @@ void loop() {
     if(3 > cmsOneBar) {                   // <--- is it too fast?
         cmsOneBar = 3;                    // <--- if so, slow it down a bit
     }                                     // <--- we must match { with }
-    long cmsNow = millis();
-    const int iQuarterNote = (cmsNow / cmsOneBar) % 4;
-    int nLedOneState = g_nLedOn;
-    int nLedTwoState = g_nLedOn;
-    if(1 < iQuarterNote) {
-        nLedOneState = g_nLedOff;
-    }
-    if(0 == iQuarterNote || 2 == iQuarterNote) {
-        nLedTwoState = g_nLedOff;
-    }
-    digitalWrite(g_pinLedOne, nLedOneState);
-    digitalWrite(g_pinLedTwo, nLedTwoState);
+    long cmsNow = millis();               // everything after this...
+    ...                                   // ...is the same as before
 }
 ```
 
