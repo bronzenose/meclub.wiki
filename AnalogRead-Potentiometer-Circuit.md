@@ -1,4 +1,4 @@
-# Analog Read the Voltage of a Potentiometer
+# Potentiometer Circuit
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg"  height="200" align="right">
 
 We're going to make the LED flash speed change by turning a knob.
@@ -14,7 +14,7 @@ You'll need to gather one potentiometer, three jumper wires, wire cutters and so
 | | | |
 |:---:|:---:|:---:|
 |<img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/bag-of-potentiometers.jpg"  height="150"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/ribbon-cable-wire-cutters.jpg"  height="150"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/wire-strippers.jpg"  height="150"> |
-| Potentiometers | Jumpers and cutters | Wire Strippers |
+| Potentiometers | Jump wire and cutters | Wire Strippers |
 
 ## Solder Female Jumper Wires to a Potentiometer
 
@@ -48,7 +48,7 @@ Find your NodeMCU and a _motor shield_.  Install the MCU in the shield.  We will
 | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-And-MotorShieldHW-588.jpg"  height="250"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588.jpg"  height="250"> | <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-And-MotorShieldHW-588-Screen.jpg"  height="250"> |
 | Shield & MCU | MCU **the right way round** | Read labels on shield |
 
-## Plug in the Potentiometer.
+## Plug in the Potentiometer
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/pot-a0-hookup.jpg" height="300" align="right">
 
 Ignore the colors of the wires.
@@ -69,9 +69,3 @@ Use a screwdriver to loosen the screws at the edge of the shield labeled `GND` a
 <img src="https://raw.githubusercontent.com/bronzenose/meclub/master/wiki-images/NodeMCU-InMotorShieldHW-588-WithPot.jpg"  height="250" align="right">
 
 The finished thing should look like this photo.  Now you can learn about how to write a program to read the position of the knob [[AnalogRead Potentiometer Code]] or you can skip the programming and just see if it works ([[the easy way|https://github.com/bronzenose/meclub/wiki/AnalogRead-Potentiometer-Code#The-Easy-Way]]).
-
-## The easy way
-
-Find the [`HelloClubFlashPot` code](https://raw.githubusercontent.com/bronzenose/meclub/master/HelloClubFlashPot/HelloClubFlashPot.ino) online.  I can show you where it is in your browser.  Create a new program in the Arduino IDE.  Copy all that new code and paste it over your new window (delete or replace the program outline they give you): Select all <kbd>⌘a</kbd> copy <kbd>⌘c</kbd> switch to Arduino IDE, select all <kbd>⌘a</kbd> and replace it by pasting <kbd>⌘v</kbd>.  Save it as `HelloClubFlashPot`.
-
-Compile and upload the program ([[see instructions|https://github.com/bronzenose/meclub/wiki/Compile-and-Upload-Over-Wifi]]).  If everything worked, turning the knob should change the LEDs flash speed.
