@@ -1,4 +1,4 @@
-*** We're going to make the knob change the flash speed ***
+* We're going to make the knob change the flash speed *
 
 ---
 
