@@ -4,6 +4,7 @@
 4) [[AnalogRead Potentiometer Circuit]]
 5) [[AnalogRead Potentiometer Code]]
 6) [[AnalogRead AnalogWrite]]
+7) [[Connect TT Motors to HW 588]]
 
 ----
 
