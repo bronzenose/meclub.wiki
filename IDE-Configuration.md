@@ -1,3 +1,4 @@
+# IDE configuration for ESP8266
 
 Before we program our microcontroller we have to install some software that lets us type in programs, compile them and send them to our hardware.  This sort of software is called an Integrated Development Environment or IDE for short.
 
