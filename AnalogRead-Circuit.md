@@ -1,4 +1,4 @@
-** We're going to build a circuit for a microcontroller to read the position of a potentiometer.**
+***We're going to build a circuit for a microcontroller to read the position of a potentiometer.***
 
 ---
 
