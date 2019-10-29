@@ -1,4 +1,6 @@
-# Make The Knob Change The Flash Speed
+**We're going to make the knob change the flash speed**
+
+---
 
 There are two ways to do this.  You can copy and paste the a new program and be done or you can change the old program by hand yourself.  You'll understand better if you change the code yourself **but** if you find it frustrating then just copy the new code.
 
