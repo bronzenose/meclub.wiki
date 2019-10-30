@@ -255,7 +255,7 @@ Compile and upload the program ([[see instructions|https://github.com/bronzenose
 
 
 
-#CHAPTER 7: Connect Motors
+# CHAPTER 7: Connect Motors
 
 ---
 
